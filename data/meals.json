@@ -1,2231 +1,7 @@
 {
  "location": "Bellevue",
- "updated": "2026-12-04T21:54:50+00:00",
+ "updated": "2026-12-08T03:26:45+00:00",
  "days": [
-  {
-   "date": "2026-11-30",
-   "meals": [
-    {
-     "name": "Lunch",
-     "stations": [
-      {
-       "name": "Wrap Culture",
-       "items": [
-        {
-         "name": "Cheddar Late",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Mixed greens, Romaine, cheddar, Smoked turkey,\nCucumber, Bell pepper, Carrot,\nCroutons, Mama Lil’s Peppers*, \nVegan Ranch"
-        },
-        {
-         "name": "Sesame Crunch",
-         "main": true,
-         "allergens": [
-          "Sesame",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Romaine, Chow Mein Noodles*, Mandarin Orange*, Tofu, Sesame Ginger Vinaigrette, Smashed Cucumbers"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Romaine",
-          "Spring Mix",
-          "Black Rice",
-          "Boiled Egg",
-          "Teriyaki Chicken",
-          "Mama Lil's Peppers",
-          "Chili Crisp Corn & Zucchini Salad"
-         ]
-        },
-        {
-         "label": "dressings",
-         "items": [
-          "Balsamic Vinaigrette",
-          "Citrus Vinaigrette",
-          "Ginger Sesame Dressing",
-          "Vegan Ranch Dressing"
-         ]
-        },
-        {
-         "label": "bases",
-         "items": [
-          "Flour Tortilla (12\")",
-          "Greens",
-          "Grilled Chicken",
-          "Tofu"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Assorted Toppings",
-          "Bell Pepper",
-          "Carrot",
-          "Cheddar",
-          "Assorted Cheeses",
-          "Crispy Noodles",
-          "Crouton",
-          "Edamame",
-          "Mandarin Orange",
-          "Parmesan",
-          "Pepperoncini",
-          "Pickled Red Onion",
-          "Swiss Cheese",
-          "Assorted Veggies",
-          "Chickpeas"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Pure",
-       "items": [
-        {
-         "name": "Herb Roasted Shrimp",
-         "main": true,
-         "allergens": [
-          "Shellfish (shrimp)"
-         ],
-         "ingredients": "shrimp, olive oil, herbs, lemon juice, salt"
-        },
-        {
-         "name": "Roasted Tofu",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Tofu, Olive Oil, Salt Pepper"
-        },
-        {
-         "name": "Miso Soup",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Water, Miso Paste*, Wakame"
-        },
-        {
-         "name": "Barley",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Wheat"
-         ],
-         "ingredients": "barley, water, salt"
-        },
-        {
-         "name": "Steamed Zucchini",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "zucchini"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Steamed Yellow Squash"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Rotating Plate",
-       "items": [
-        {
-         "name": "Swedish Meatballs",
-         "main": true,
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Ground Pork, Ground Beef, Onion, Egg, Milk, Bread Crumb*, Salt, White Pepper, Rice Bran Oil, Parsley, Tamari*, Heavy Cream, Chicken Stock"
-        },
-        {
-         "name": "Braised Tofu and Mushrooms",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Button Mushroom, Tofu, Onion, Cornstarch, Oat Milk, Vegan Butter*, Chives, Salt, White Pepper, Vegan Cream Cheese*, Nutritional Yeast, Tamari*, Rice Bran Oil"
-        },
-        {
-         "name": "Boiled Potatoes",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Potato, Dill, Vegan Butter, salt, white pepper"
-        },
-        {
-         "name": "Pickled Beets",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Beets, Orange, Caraway, Coriander, Red wine vinegar, Agave, Salt, Chives"
-        },
-        {
-         "name": "Cucumber Salad",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Cucumber, Dill, white Vinegar, Salt"
-        }
-       ]
-      },
-      {
-       "name": "Wok N tandoor",
-       "items": [
-        {
-         "name": "Halal Chicken Karachi",
-         "main": true,
-         "ingredients": "Halal Chicken Thigh, Rice Bran Oil, Garlic Paste, Ginger Paste, Serrano Chilies, Coriander, Cumin, Salt, Turmeric, Salt, Garam Masala*, Roma Tomatoes, Cilantro"
-        },
-        {
-         "name": "Basmati Rice",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "basmati rice, salt"
-        },
-        {
-         "name": "Yellow Dal Tadka",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Wheat"
-         ],
-         "ingredients": "Yellow Lentils, Onion, Tomato, Garlic, Ginger, Green Chili, Cumin Seeds, Mustard Seeds, Turmeric, Garam Masala*, Red Chili Powder, Asafoetida*, Curry Leaves, Cilantro, Lemon Juice, Salt, Oil"
-        },
-        {
-         "name": "Steamed Cauliflower w/ Peas",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "cauliflower, peas, Cumin, Ginger, Turmeric, Garam Masala*, Salt"
-        },
-        {
-         "name": "Naan",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Naan"
-        }
-       ],
-       "extras": [
-        {
-         "label": "toppings",
-         "items": [
-          "Tamarind Chutney"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "Fruit"
-        },
-        {
-         "name": "Double Chocolate Macaroons",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy"
-         ],
-         "ingredients": "Chocolate chips, coconut, sugar, cocoa powder, salt, egg whites",
-         "main": true
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Breakfast",
-     "stations": [
-      {
-       "name": "Hot Breakfast",
-       "items": [
-        {
-         "name": "Breakfast Burrito with Pork Bao Filling",
-         "main": true,
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Tortilla, Cheddar Cheese, Egg, Onion, Bell Pepper, Pork Butt, Onion, Garlic, Ginger, Rice Bran Oil, Salt, Pepper, Tamari, honey, sugar, Tater Tots"
-        },
-        {
-         "name": "Crispy Tofu and Egg Burrito",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Egg, tofu, Onion, Bell Pepper, Cheddar Cheese, Tortilla, Rice Bran oil, Salt, Pepper, tater Tots"
-        }
-       ],
-       "extras": [
-        {
-         "label": "sauces",
-         "items": [
-          "Sour Cream"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Continental Breakfast",
-       "items": [
-        {
-         "name": "Overnight Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
-        },
-        {
-         "name": "Chia Pudding",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "coconut milk, chia seed, agave, salt"
-        },
-        {
-         "name": "Greek Yogurt",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "Greek Yogurt"
-        },
-        {
-         "name": "Vegan Coconut Yogurt",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Plant based Coconut Yogurt"
-        },
-        {
-         "name": "Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Oats, water"
-        },
-        {
-         "name": "Hard Boiled Eggs",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg"
-         ],
-         "ingredients": "Egg"
-        },
-        {
-         "name": "Seasonal Fruit",
-         "tags": [
-          "VG"
-         ]
-        },
-        {
-         "name": "Macrina Lemon Lavender Cake",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ]
-        }
-       ],
-       "extras": [
-        {
-         "label": "toppings",
-         "items": [
-          "Assorted Toppings",
-          "Brown Sugar",
-          "Granola",
-          "Chocolate Chips",
-          "Golden Raisins",
-          "Assorted Spreads",
-          "Peanut Butter",
-          "Almond Butter",
-          "Cream Cheese",
-          "Butter",
-          "Assorted Nuts",
-          "Almonds",
-          "Walnut",
-          "Watermelon"
-         ]
-        },
-        {
-         "label": "more",
-         "items": [
-          "Chia Seed",
-          "Cottage Cheese",
-          "Canteloupe",
-          "Pineapple",
-          "HoneyDew",
-          "Blueberries",
-          "Gluten Free Bread",
-          "Sourdough",
-          "Whole Wheat Bread",
-          "Canteloupe, Cucumber, Lime, Mint Spa Water",
-          "Pineapple, Red Apple, Thyme Spa Water"
-         ]
-        },
-        {
-         "label": "sauces",
-         "items": [
-          "Jam"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "6th floor Shortbread Cookies",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
-         "main": true
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "meals": [
-    {
-     "name": "Lunch",
-     "stations": [
-      {
-       "name": "Wrap Culture",
-       "items": [
-        {
-         "name": "Cheddar Late",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Mixed greens, Romaine, cheddar, Smoked turkey,\nCucumber, Bell pepper, Carrot,\nCroutons, Mama Lil’s Peppers*, \nVegan Ranch"
-        },
-        {
-         "name": "Sesame Crunch",
-         "main": true,
-         "allergens": [
-          "Sesame",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Romaine, Chow Mein Noodles*, Mandarin Orange*, Tofu, Sesame Ginger Vinaigrette, Smashed Cucumbers"
-        },
-        {
-         "name": "Teriyaki Chicken",
-         "main": true,
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "chicken, rice bran oil, salt, pepper, teriyaki sauce (Tamari*, Mirin, Pineapple Juice, Soy Sauce*, Brown Sugar, Water, Garlic, Ginger, Cornstarch)"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Romaine*",
-          "Spring Mix*",
-          "Black Rice",
-          "Boiled Egg",
-          "Mama Lil Pepper",
-          "Chili Crisp Corn & Asparagus Salad"
-         ]
-        },
-        {
-         "label": "bases",
-         "items": [
-          "Flour Tortilla (12\")",
-          "Greens",
-          "Grilled Chicken",
-          "Tofu"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Assorted Toppings",
-          "Bell Pepper*",
-          "Carrot*",
-          "Cheddar",
-          "Assorted Cheeses",
-          "Crispy Noodles",
-          "Edamame*",
-          "Mandarin Orange*",
-          "Parmesan",
-          "Pepperoncini",
-          "Pickled Red Onion",
-          "Swiss Cheese*",
-          "Assorted Veggies",
-          "Chickpeas",
-          "Cucumbers",
-          "Crouton"
-         ]
-        },
-        {
-         "label": "dressings",
-         "items": [
-          "Balsamic Vinaigrette",
-          "Vegan Ranch Dressing",
-          "Caesar Dressing",
-          "Citrus Vinaigrette",
-          "Ginger Sesame Dressing"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Pure",
-       "items": [
-        {
-         "name": "Grilled Chicken Breast",
-         "main": true,
-         "ingredients": "chicken breast, kosher salt, Olive oil, Pepper"
-        },
-        {
-         "name": "Herb Roasted Tofu",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "tofu, olive oil, rosemary, salt, pepper"
-        },
-        {
-         "name": "Quinoa Pilaf",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Quinoa, salt, Onion, celery, carrot, mint, Olive oil"
-        },
-        {
-         "name": "Steamed Bok Choy",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Bok Choy"
-        },
-        {
-         "name": "Mushroom Soup",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Button Mushroom, onion, cornstarch, oat milk*, vegan butter, chives, salt, white pepper, vegan cream cheese*, nutritional yeast, Tamari*, parsley"
-        }
-       ]
-      },
-      {
-       "name": "Rotating Plate",
-       "items": [
-        {
-         "name": "Mustard & Herb Crusted Spatchcock Roast Chicken",
-         "main": true,
-         "ingredients": "Whole Chicken, garlic, Herbs (Rosemary, Thyme, Savory, Parsley) Dijon Mustard*, Yellow Mustard*, Extra virgin olive oil, Agave, Salt, Pepper, rice bran oil"
-        },
-        {
-         "name": "Grains Salad",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Wheat"
-         ],
-         "ingredients": "Spinach, Red Onion, Sundried Tomato, Barley, Black Lentils, Rosemary, Balsamic vinegar, Black Pepper, salt"
-        },
-        {
-         "name": "Glazed Carrots",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Carrots, Agave, Lemon Juice, Rice Bran oil, Tarragon, Parsley, salt, pepper"
-        },
-        {
-         "name": "Roasted Mushrooms",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "mushrooms, Garlic, Herbs (Rosemary, Thyme, Savory, Parsley), Extra Virgin olive oil, Salt, Pepper"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Grilled Portabella"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Wok N tandoor",
-       "items": [
-        {
-         "name": "White Fish",
-         "main": true,
-         "allergens": [
-          "Fish"
-         ],
-         "ingredients": "White Fish, ginger, garlic, salt, black pepper, cilantro, rice bran oil"
-        },
-        {
-         "name": "Curry",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "cumin powder, coriander powder, salt, black pepper, garam masala*, cream, curry powder, tomatoes, kasuri methi*, curry leaves, cumin seeds, red chilis"
-        },
-        {
-         "name": "Basmati Rice",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "basmati rice, water"
-        },
-        {
-         "name": "Aloo Mutter Mushrooms",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Ginger, Garlic, Rice Bran Oil, Salt, Black pepper, Coriander, Cardamom, Pea, Button Mushroom, Tomato, Red Chili Powder, Coriander, Turmeric, Raisin, Green Chili"
-        },
-        {
-         "name": "Sesame Thoran Style Salad",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Sesame"
-         ],
-         "ingredients": "Black Sesame seeds, cumin seeds, onion, garlic, chili, curry leaves, tumeric, coconut, salt, red cabbage, carrot"
-        },
-        {
-         "name": "Naan",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Naan"
-        }
-       ],
-       "extras": [
-        {
-         "label": "sauces",
-         "items": [
-          "Raita"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Hot Hands",
-       "items": [
-        {
-         "name": "Chicken Parm Sandwich",
-         "main": true,
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Chicken Breast, Egg, Flour, salt, Pepper, Panko Bread Crumb*, Rice bran Oil, Hoagie Roll*, Mozzarella Cheese*, Diced Tomato, Onion, Garlic, Oregano, Basil, Olive oil,  red pepper flakes"
-        },
-        {
-         "name": "Fried Mushroom Parm Sandwich",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Mushroom, Egg, Flour, salt, Pepper, Panko Bread Crumb*, Rice bran Oil, Hoagie Roll*, Mozzarella Cheese*, Diced Tomato, Onion, Garlic, Oregano, Basil, Olive oil, red pepper flakes"
-        },
-        {
-         "name": "French Fries",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "French fries"
-        },
-        {
-         "name": "Onion Rings",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Onion Rings"
-        },
-        {
-         "name": "Chopped Salad",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "romaine lettuce, raddichio, garbanzo beans, tomato, pickled red onion, pepperoncini peppers, cucumbers, red wine vinegar, garlic, oregano, basil, onion powder, salt, black pepper, olive oil, red pepper flakes"
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "Fruit"
-        },
-        {
-         "name": "Espresso Cannoli Cups",
-         "allergens": [
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Ricotta Cheese, Mascarpone Cheese, Vanilla, Sugar, Orange Zest, Salt, Heavy Cream, Coffee Liquor, Cannoli Shell, Cocoa Powder",
-         "main": true
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Breakfast",
-     "stations": [
-      {
-       "name": "Hot Breakfast",
-       "items": [
-        {
-         "name": "Huevos Rancheros",
-         "main": true,
-         "allergens": [
-          "Egg",
-          "Milk"
-         ],
-         "ingredients": "Corn tortilla, Ground Chicken, Cumin, Onion, Garlic, Rice bran Oil, Tomato, Paprika, Chili, Lime Juice, Salt, Pepper, Egg, Cotija, cilantro"
-        },
-        {
-         "name": "Huevos Rancheros with Beans",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk"
-         ],
-         "ingredients": "Corn tortilla, White Beans, Cumin, Onion, Garlic, Rice bran Oil, Tomato, Paprika, Chili, Lime Juice, Salt, Pepper, Egg, Cotija, cilantro"
-        }
-       ]
-      },
-      {
-       "name": "Continental Breakfast",
-       "items": [
-        {
-         "name": "Overnight Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
-        },
-        {
-         "name": "Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Oats, water"
-        },
-        {
-         "name": "Chia Pudding",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "coconut milk, chia seed, agave, salt"
-        },
-        {
-         "name": "Vegan Coconut Yogurt",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Plant based Coconut Yogurt"
-        },
-        {
-         "name": "Greek Yogurt",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "Greek Yogurt"
-        },
-        {
-         "name": "Hard Boiled Eggs",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg"
-         ],
-         "ingredients": "Egg"
-        },
-        {
-         "name": "Seasonal Fruit",
-         "tags": [
-          "VG"
-         ]
-        },
-        {
-         "name": "Hazelnut Nutella Brioche Mini Roll",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Tree nuts (hazelnut)",
-          "Wheat"
-         ]
-        }
-       ],
-       "extras": [
-        {
-         "label": "toppings",
-         "items": [
-          "Assorted Nuts",
-          "Almonds",
-          "Walnut",
-          "Assorted Spreads",
-          "Cream Cheese",
-          "Peanut Butter",
-          "Almond Butter",
-          "Butter",
-          "Assorted Toppings",
-          "Brown Sugar",
-          "Chocolate Chips",
-          "Golden Raisins",
-          "Granola",
-          "Watermelon"
-         ]
-        },
-        {
-         "label": "more",
-         "items": [
-          "Cottage Cheese",
-          "Chia Seed",
-          "Blueberries",
-          "Canteloupe",
-          "HoneyDew",
-          "Pineapple",
-          "Gluten Free Bread",
-          "Sourdough",
-          "Whole Wheat Bread",
-          "Spa Water 1",
-          "Spa Water 2"
-         ]
-        },
-        {
-         "label": "sauces",
-         "items": [
-          "Jam"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "6th floor Shortbread Cookies",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
-         "main": true
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "meals": [
-    {
-     "name": "Lunch",
-     "stations": [
-      {
-       "name": "Wrap Culture",
-       "items": [
-        {
-         "name": "Cheddar Late",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Mixed greens, Romaine, cheddar, Smoked turkey,\nCucumber, Bell pepper, Carrot,\nCroutons, Mama Lil’s Peppers*, \nVegan Ranch"
-        },
-        {
-         "name": "Sesame Crunch",
-         "main": true,
-         "allergens": [
-          "Sesame",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Romaine, Chow Mein Noodles*, Mandarin Orange*, Tofu, Sesame Ginger Vinaigrette, Smashed Cucumbers"
-        }
-       ],
-       "extras": [
-        {
-         "label": "bases",
-         "items": [
-          "Flour Tortilla (12\")",
-          "Greens",
-          "Grilled Chicken",
-          "Tofu"
-         ]
-        },
-        {
-         "label": "more",
-         "items": [
-          "Romaine",
-          "Spring Mix",
-          "Black Rice",
-          "Boiled Egg",
-          "Mama Lil Pepper*"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Assorted Cheeses",
-          "Assorted Toppings",
-          "Assorted Veggies",
-          "Bell Pepper*",
-          "Carrot*",
-          "Edamame*",
-          "Mandarin Orange*",
-          "Havarti",
-          "Cheddar",
-          "Parmesan",
-          "Pickled Red Onion",
-          "Pepperoncini*",
-          "Crispy Noodles",
-          "Crouton"
-         ]
-        },
-        {
-         "label": "dressings",
-         "items": [
-          "Balsamic Vinaigrette",
-          "Vegan Ranch Dressing",
-          "Citrus Vinaigrette",
-          "Ginger Sesame Dressing"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Pure",
-       "items": [
-        {
-         "name": "Miso Roasted Chicken",
-         "main": true,
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Chicken, Agave, Miso, Mirin, Shao Hsing Rice Wine"
-        },
-        {
-         "name": "Sesame Roasted Tofu",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Sesame"
-         ],
-         "ingredients": "tofu, Sesame seeds, Oat Milk, Nutritional Yeast, Cornstarch, Salt, White pepper"
-        },
-        {
-         "name": "Roasted Sweet Potato",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Sweet Potato"
-        },
-        {
-         "name": "Steamed Broccoli",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Broccoli"
-        },
-        {
-         "name": "Beet Soup",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Beets, Orange, Caraway, Red wine vinegar, Agave, Salt, Pepper, lemon juice, vegetable stock, rice bran oil"
-        }
-       ],
-       "extras": [
-        {
-         "label": "toppings",
-         "items": [
-          "Grilled Chicken"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Rotating Plate",
-       "items": [
-        {
-         "name": "Portugese Pork and Clam Stew",
-         "main": true,
-         "allergens": [
-          "Shellfish (clam)"
-         ],
-         "ingredients": "Pork Butt, Clams, Tomato, Paprika, Rice bran Oil, Salt, Pepper, Clam Juice, Herbs, Onion, Garlic, Onion, white wine, Lemon Zest, Salt, Pepper"
-        },
-        {
-         "name": "White Bean, Kale & Tomato Stew",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "White beans, Onion, Diced Tomato, Garlic, Kale, Lemon Juice, Parsley, Salt, Pepper, Oregano, Lemon Juice, Olive oil"
-        },
-        {
-         "name": "Portuguese Roasted Potato",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Potato, Smoked Paprika, Olive oil, Garlic, Salt, Pepper"
-        },
-        {
-         "name": "Tomato, Cucumber and Herb Salad",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Roma Tomato, Cucumber, Red Onion, Parsley, Cilantro, Chive, Red Wine Vinegar, Olive oil, Coriander, Salt, Pepper"
-        }
-       ],
-       "extras": [
-        {
-         "label": "sauces",
-         "items": [
-          "Piri Piri Sauce"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Wok N tandoor",
-       "items": [
-        {
-         "name": "Indian Roasted Chicken",
-         "main": true,
-         "ingredients": "chicken, ginger paste, garlic paste, dry fenugreek leaves, cumin powder, coriander powder, Garam  masala*, salt, black pepper, Rice Bran Oil"
-        },
-        {
-         "name": "Palak Paneer",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "Paneer, Spinach, Rice Bran Oil, Onion, Tomatoes, Ginger, Garlic, Salt, Garam Masala*, Kasuri Methi, Water, Heavy Cream, cumin seed, cumin powder, coriander powder, curry powder*"
-        },
-        {
-         "name": "Dal Makani",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Wheat"
-         ],
-         "ingredients": "Black Lentils, Kidney Beans, Coconut Oil, Onions, Garlic, Ginger, Tomato Paste, Asafoetida, Turmeric, Garam Masala*, Coconut Cream, Cilantro, Roma Tomatoes, Salt, coconut milk"
-        },
-        {
-         "name": "Garlic Naan",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "garlic, butter, salt, naan"
-        },
-        {
-         "name": "Basmati Rice",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "basmati rice, water"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Tandoori Chicken",
-          "Stir Fried Rice"
-         ]
-        },
-        {
-         "label": "sauces",
-         "items": [
-          "Mint Chutney"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Hot Hands",
-       "items": [
-        {
-         "name": "BLT Pizza",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour), Bacon, Lettuce, Tomato, Mozzarella Cheese, Garlic, Milk, Heavy Cream, Oregano, Parsley, lemon juice"
-        },
-        {
-         "name": "Roasted cauliflower, Pepita Pesto & Mozzarella Cheese Pizza",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour), Cauliflower, Pumpkin seed, Arugula, Basil, Parsley, Garlic, Rice bran Oil, lemon juice, parmesan Cheese, Sundried Tomatoes"
-        },
-        {
-         "name": "Pepperoni Pizza",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Tomato Sauce (Crushed Tomato, Olive Oil, Onion, Garlic, Basil, Oregano, Salt, Pepper) Mozzarella Cheese, pepperoni"
-        },
-        {
-         "name": "Chopped Salad",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Romaine lettuce, Red Cabbage, Garbanzo Bean, Tomato, Cucumber, Pickled Red Onion, Pickling Spice, Pepperoncini Peppers, Red Wine Vinegar, Oregano, Basil, Onion Powder, Salt, Black Pepper, Olive Oil, Rice Bran Oil, Basil, jalapeno, garlic powder, garlic, cucumber, celery"
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "Fruit"
-        },
-        {
-         "name": "Peanut Butter Cookies",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Peanut",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Peanut butter cookies",
-         "main": true
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Breakfast",
-     "stations": [
-      {
-       "name": "Hot Breakfast",
-       "items": [
-        {
-         "name": "Strata",
-         "main": true,
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Bread, Mushrooms, Cheddar Cheese, Egg, Spinach, Sundried Tomato, Heavy Cream, Butter, Milk, Parsley, Turkey"
-        },
-        {
-         "name": "Vegetarian Strata",
-         "main": true,
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Bread, Mushrooms, Cheddar Cheese, Egg, Spinach, Sundried Tomato, Heavy Cream, Butter, Milk, Parsley"
-        }
-       ],
-       "extras": [
-        {
-         "label": "sauces",
-         "items": [
-          "Mornay Sauce"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Continental Breakfast",
-       "items": [
-        {
-         "name": "Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Oats, water"
-        },
-        {
-         "name": "Overnight Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
-        },
-        {
-         "name": "Chia Pudding",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "coconut milk, chia seed, agave, salt"
-        },
-        {
-         "name": "Vegan Coconut Yogurt",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Plant based Coconut Yogurt"
-        },
-        {
-         "name": "Greek Yogurt",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "Greek Yogurt"
-        },
-        {
-         "name": "Hard Boiled Eggs",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg"
-         ],
-         "ingredients": "Egg"
-        },
-        {
-         "name": "Seasonal Fruit",
-         "tags": [
-          "VG"
-         ]
-        },
-        {
-         "name": "Cranberry Orange Muffins",
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Milk, rice bran oil, egg, yogurt, flour, sugar, baking powder, salt, nutmeg, orange zest, cranberries, white chocolate chips, coarse sugar"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Sourdough",
-          "Chia Seed",
-          "Cottage Cheese",
-          "Blueberries",
-          "Canteloupe",
-          "HoneyDew",
-          "Pineapple",
-          "Gluten Free Bread",
-          "Whole Wheat Bread",
-          "Spa Water 1",
-          "Spa Water 2"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Almond Butter",
-          "Almonds",
-          "Assorted Nuts",
-          "Assorted Spreads",
-          "Assorted Toppings",
-          "Brown Sugar",
-          "Butter",
-          "Chocolate Chips",
-          "Cream Cheese",
-          "Golden Raisins",
-          "Granola",
-          "Peanut Butter",
-          "Walnut",
-          "Watermelon"
-         ]
-        },
-        {
-         "label": "sauces",
-         "items": [
-          "Jam"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "6th floor Shortbread Cookies",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
-         "main": true
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "meals": [
-    {
-     "name": "Lunch",
-     "stations": [
-      {
-       "name": "Wrap Culture",
-       "items": [
-        {
-         "name": "Sesame Crunch",
-         "main": true,
-         "allergens": [
-          "Sesame",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Romaine, Chow Mein Noodles*, Mandarin Orange*, Tofu, Sesame Ginger Vinaigrette, Smashed Cucumbers"
-        },
-        {
-         "name": "Cheddar Late",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Mixed greens, Romaine, cheddar, Smoked turkey,\nCucumber, Bell pepper, Carrot,\nCroutons, Mama Lil’s Peppers*, \nVegan Ranch"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Romaine",
-          "Spring Mix",
-          "Black Rice",
-          "Boiled Egg",
-          "Mama Lil's Peppers",
-          "Teriyaki Chicken",
-          "Sesame Chili Crisp Corn & Zucchini Salad"
-         ]
-        },
-        {
-         "label": "bases",
-         "items": [
-          "Greens",
-          "Flour Tortilla (12\")",
-          "Grilled Chicken",
-          "Tofu"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Assorted Cheeses",
-          "Assorted Toppings",
-          "Assorted Veggies",
-          "Bell Pepper",
-          "Carrot",
-          "Edamame",
-          "Mandarin Orange",
-          "Chickpeas",
-          "Havarti Cheese",
-          "Cheddar",
-          "Parmesan",
-          "Cucumber",
-          "Pickled Red Onion",
-          "Pepperoncini",
-          "Crispy Noodles",
-          "Crouton"
-         ]
-        },
-        {
-         "label": "dressings",
-         "items": [
-          "Balsamic Vinaigrette",
-          "Vegan Ranch Dressing",
-          "Caesar Dressing",
-          "Citrus Vinaigrette",
-          "Ginger Sesame Dressing"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Pure",
-       "items": [
-        {
-         "name": "Pan Roasted Herb Chicken",
-         "main": true,
-         "ingredients": "Chicken, olive oil, salt, pepper, sage"
-        },
-        {
-         "name": "Lentil and Chickpeas",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Lentil, Chickpeas, Celery, carrots, Olive oil, lemon juice, salt, Parsley"
-        },
-        {
-         "name": "Steamed Zucchini",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "zucchini"
-        },
-        {
-         "name": "Steamed Cabbage",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Cabbage, Olive oil, Salt"
-        },
-        {
-         "name": "Roasted Vegetable Soup",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Mushroom, zucchini, onion, garlic, vegetable stock, parsley, olive oil, salt, pepper"
-        }
-       ]
-      },
-      {
-       "name": "Rotating Plate",
-       "items": [
-        {
-         "name": "Caribbean Chicken Mojo",
-         "main": true,
-         "ingredients": "Chicken Thighs, Onion, Garlic, Habanero chili, Cumin, Coriander, Cilantro, Lime juice, Orange Juice, Lemon Juice, Garlic, Parsley, Guajillo Chili, Rice Bran Oil, Salt, Pepper"
-        },
-        {
-         "name": "Mojo Roasted Tofu",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Tofu, Onion, Garlic, Habanero chili, Cumin, Coriander, Cilantro, Lime juice, Orange Juice, Lemon Juice, Garlic, Parsley, Guajillo Chili, Rice Bran Oil, Salt, Pepper"
-        },
-        {
-         "name": "Coconut Rice with Pigeon Peas",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "rice, coconut, Sugar, Salt, Water, Black Eyed Peas"
-        },
-        {
-         "name": "Steamed Squash with Lime",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Zucchini, Summer Squash, Lime Juice, Garlic, Ginger, Rice Bran Oil, Agave, Sunflower Seeds"
-        },
-        {
-         "name": "Roasted Plantains",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Plantain, Sugar, Cinnamon, Harissa, Salt, Rice bran Oil, Allspice"
-        }
-       ]
-      },
-      {
-       "name": "Wok N tandoor",
-       "items": [
-        {
-         "name": "Lamb Kadai",
-         "main": true,
-         "ingredients": "Lamb, Onion, Roma Tomato, Red Bell Pepper, Green Bell Pepper, Garlic, Ginger, Green Chili, Cilantro, Cumin, Coriander, Garam Masala*, Turmeric, Kashmiri Chili Powder, Fenugreek, Salt, Black Pepper, Oil, Lemon Juice, Diced Tomato"
-        },
-        {
-         "name": "Curry",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "Tomatoes, heavy Cream, Coriander powder, cumin powder, Garam Masala*, Dry Fenugreek leaves, salt, pepper, onions, nutmeg powder, clove powder"
-        },
-        {
-         "name": "Masala Egg",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg"
-         ],
-         "ingredients": "Rice Bran oil, Garam Masala*, Coriander, Cumin, Salt, Black Pepper, Cilantro, Egg"
-        },
-        {
-         "name": "Aloo Gobi",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Potatoes, cauliflower, onion, tomatoes, garlic, ginger, cumin seeds, turmeric, coriander, garam masala*, chili powder, salt, cilantro, vegetable oil, lemon juice"
-        },
-        {
-         "name": "Sesame Turmeric Rice with Peas",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Sesame"
-         ],
-         "ingredients": "Basmati Rice, Turmeric, Salt, Peas, curry leaves, black sesame seeds"
-        },
-        {
-         "name": "Cilantro garlic Naan",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "garlic, butter, salt, naan*, cilantro"
-        }
-       ],
-       "extras": [
-        {
-         "label": "sauces",
-         "items": [
-          "Mango Chutney"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Hot Hands",
-       "items": [
-        {
-         "name": "Korean Gochujang Glazed Chicken Sandwich",
-         "allergens": [
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Chicken Thigh, Onion, Garlic, Ginger, Scallion, Gochujang*, Sugar, Tamari*, Vinegar, honey, Bread Roll (Flour, yeast, salt, Olive oil, Malt, Water) Cabbage, Scallion, Pickled Ginger, Cilantro, Jalapeno, Red Onion",
-         "main": true
-        },
-        {
-         "name": "Tofu and Grilled Pineapple Sandwich",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Tofu, Pineapple, Onion, Garlic, Ginger, Scallion, Gochujang*, Sugar, Tamari*, Vinegar, honey, Bread Roll (Flour, yeast, salt, Olive oil, Malt, Water) Cabbage, Scallion, Pickled Ginger, Cilantro, Jalapeno, Red Onion"
-        },
-        {
-         "name": "Yakisoba Noodle Slaw",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Yakisoba Noodles*, cabbage, Carrot, Scallion, Vinegar, Sugar, Salt, Rice Bran Oil, Broccoli, Vegan Mayonnaise*"
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "Fruit"
-        },
-        {
-         "name": "M&m Rice Krispy Treats",
-         "allergens": [
-          "Milk",
-          "Soy"
-         ],
-         "ingredients": "Rice Krispy Cereal, butter, marshmallows (may contain Animal Byproduct), M&M candy, salt, vanilla",
-         "main": true
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Breakfast",
-     "stations": [
-      {
-       "name": "Hot Breakfast",
-       "items": [
-        {
-         "name": "Spanish Tortilla Breakfast Torta",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Wheat"
-         ],
-         "ingredients": "Hoagie Roll, Potato, Onion, Paprika, Liquid Egg, Olive Oil, Parsley, Garlic, Mayonnaise, Tomato, Salt, Pepper"
-        },
-        {
-         "name": "Spanish Tortilla Ham Breakfast Torta",
-         "main": true,
-         "allergens": [
-          "Egg",
-          "Wheat"
-         ],
-         "ingredients": "Hoagie Roll, Potato, Onion, Paprika, Liquid Egg, Olive Oil, Parsley, Prosciutto, Garlic, Mayonnaise, Tomato, Salt, Pepper"
-        }
-       ]
-      },
-      {
-       "name": "Continental Breakfast",
-       "items": [
-        {
-         "name": "Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Oats, water"
-        },
-        {
-         "name": "Overnight Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
-        },
-        {
-         "name": "Chia Pudding",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "coconut milk, chia seed, agave, salt"
-        },
-        {
-         "name": "Vegan Coconut Yogurt",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Plant based Coconut Yogurt"
-        },
-        {
-         "name": "Greek Yogurt",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "Greek Yogurt"
-        },
-        {
-         "name": "Hard Boiled Eggs",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg"
-         ],
-         "ingredients": "Egg"
-        },
-        {
-         "name": "Seasonal Fruit",
-         "tags": [
-          "VG"
-         ]
-        },
-        {
-         "name": "Macrina Raspberry Cornetto",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "MACRINA RASPBERRY CORNETTO"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Sourdough",
-          "Chia Seed",
-          "Cottage Cheese",
-          "Blueberries",
-          "Canteloupe",
-          "HoneyDew",
-          "Pineapple",
-          "Gluten Free Bread",
-          "Whole Wheat Bread",
-          "Spa Water 1",
-          "Spa Water 2"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Almond Butter",
-          "Almonds",
-          "Assorted Nuts",
-          "Assorted Spreads",
-          "Assorted Toppings",
-          "Brown Sugar",
-          "Butter",
-          "Chocolate Chips",
-          "Cream Cheese",
-          "Golden Raisins",
-          "Granola",
-          "Peanut Butter",
-          "Walnut",
-          "Watermelon",
-          "Candied Ginger Cream Cheese"
-         ]
-        },
-        {
-         "label": "sauces",
-         "items": [
-          "Jam"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "6th floor Shortbread Cookies",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
-         "main": true
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "meals": [
-    {
-     "name": "Lunch",
-     "stations": [
-      {
-       "name": "Wrap Culture",
-       "items": [
-        {
-         "name": "Cheddar Late",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Mixed greens, Romaine, cheddar, Smoked turkey,\nCucumber, Bell pepper, Carrot,\nCroutons, Mama Lil’s Peppers*, \nVegan Ranch"
-        },
-        {
-         "name": "Sesame Crunch",
-         "main": true,
-         "allergens": [
-          "Sesame",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Romaine, Chow Mein Noodles*, Mandarin Orange*, Tofu, Sesame Ginger Vinaigrette, Smashed Cucumbers"
-        }
-       ],
-       "extras": [
-        {
-         "label": "bases",
-         "items": [
-          "Flour Tortilla (12\")",
-          "Greens",
-          "Grilled Miso Chicken",
-          "Tofu"
-         ]
-        },
-        {
-         "label": "more",
-         "items": [
-          "Romaine*",
-          "Spring Mix*",
-          "Black Rice",
-          "Boiled Egg",
-          "Mama Lil Pepper*",
-          "Teriyaki Chicken",
-          "Chili Crisp Corn & Zucchini Salad"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Assorted Cheeses",
-          "Assorted Toppings",
-          "Assorted Veggies",
-          "Bell Pepper*",
-          "Carrot*",
-          "Edamame*",
-          "Mandarin Orange*",
-          "Havarti Cheese",
-          "Cheddar*",
-          "Parmesan*",
-          "Pickled Red Onion",
-          "Pepperoncini*",
-          "Crispy Noodles",
-          "Crouton",
-          "Chickpeas",
-          "Cucumbers",
-          "Grilled Chicken"
-         ]
-        },
-        {
-         "label": "dressings",
-         "items": [
-          "Balsamic Vinaigrette",
-          "Vegan Ranch Dressing",
-          "Citrus Vinaigrette",
-          "Ginger Sesame Dressing",
-          "Caesar Dressing"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Pure",
-       "items": [
-        {
-         "name": "Seared Chicken with Pomegranate & Sesame Za'atar",
-         "main": true,
-         "allergens": [
-          "Sesame"
-         ],
-         "ingredients": "chicken, za'atar, pomegranate, salt, pepper, olive oil"
-        },
-        {
-         "name": "Charred Glazed Sesame Eggplant",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Sesame",
-          "Soy"
-         ],
-         "ingredients": "Eggplant, dry rub (brown sugar, garlic powder, salt, white pepper, paprika, five spice, ground ginger), glaze (sesame oil, garlic, ginger, sugar, tamari*, rice vinegar, honey, red pepper flakes)"
-        },
-        {
-         "name": "Brown Rice",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "brown rice, olive oil, water, parsley"
-        },
-        {
-         "name": "Steamed Carrot",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "carrots"
-        },
-        {
-         "name": "Cuban Tomato Soup",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Onion, Garlic, Habanero chili, Cumin, Coriander, Cilantro, Lime juice, Orange Juice, Lemon Juice, Garlic, Parsley, Guajillo Chili, Rice Bran Oil, Tomato Paste, water, garlic, salt, pepper"
-        }
-       ]
-      },
-      {
-       "name": "Rotating Plate",
-       "items": [
-        {
-         "name": "Jambalaya with Chicken, eggplant, mushroom",
-         "main": true,
-         "ingredients": "Chicken, eggplant, mushroom, Onion, Pepper, Celery, Tomato, Cajun Seasoning*, Long Grain Rice, parsley, Chili pepper, Paprika, Lemon Juice, Tomato Paste"
-        },
-        {
-         "name": "Maque Choux",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Corn, Peppers, Onion, Oat Milk, Cajun Spice*, Cornstarch, Salt, Pepper, Rice Bran Oil"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Jambalaya with Eggplant & Mushroom"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Smokey Black Eyed Peas"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "Fruit"
-        },
-        {
-         "name": "Double Chocolate Chip Cookie",
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Double Chocolate Chip Cookie",
-         "main": true
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Breakfast",
-     "stations": [
-      {
-       "name": "Hot Breakfast",
-       "items": [
-        {
-         "name": "Scrambled Chicken and Egg Bowl",
-         "main": true,
-         "allergens": [
-          "Egg",
-          "Milk"
-         ],
-         "ingredients": "Liquid Egg, Ground Chicken, Tomato, Spinach, Pepper, Mushroom, Onion, Maple syrup, Sage, allspice, rosemary, parsley, Rice Bran Oil, Salt, Pepper, cheddar cheese"
-        },
-        {
-         "name": "Scrambled Tofu Bowl",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Soy"
-         ],
-         "ingredients": "Tofu, Rice Bran Oil, Salt, Pepper, Paprika, Tomato, Spinach, Pepper, Mushroom, Onion, Maple syrup, Sage, allspice, rosemary, parsley, Rice Bran Oil, Salt, Pepper, cheddar cheese"
-        }
-       ]
-      },
-      {
-       "name": "Continental Breakfast",
-       "items": [
-        {
-         "name": "Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Oats, water"
-        },
-        {
-         "name": "Overnight Oats",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
-        },
-        {
-         "name": "Chia Pudding",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "coconut milk, chia seed, agave, salt"
-        },
-        {
-         "name": "Vegan Coconut Yogurt",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Plant based Coconut Yogurt"
-        },
-        {
-         "name": "Greek Yogurt",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "Greek Yogurt"
-        },
-        {
-         "name": "Hard Boiled Eggs",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg"
-         ],
-         "ingredients": "Egg"
-        },
-        {
-         "name": "Seasonal Fruit",
-         "tags": [
-          "VG"
-         ]
-        },
-        {
-         "name": "Chocolate Walnut Biscotti",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Soy",
-          "Tree nuts (almond)",
-          "Tree nuts (walnut)",
-          "Wheat"
-         ],
-         "ingredients": "flour, sugar, baking powder, salt, cinnamon, cardamom, butter, eggs, chocolate chips, walnuts, vanilla extract, almond extract"
-        }
-       ],
-       "extras": [
-        {
-         "label": "more",
-         "items": [
-          "Sourdough",
-          "Chia Seed",
-          "Cottage Cheese",
-          "Blueberries",
-          "Canteloupe",
-          "HoneyDew",
-          "Pineapple",
-          "Gluten Free Bread",
-          "Whole Wheat Bread",
-          "Spa Water 1",
-          "Spa Water 2"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Almond Butter",
-          "Almonds",
-          "Assorted Nuts",
-          "Assorted Spreads",
-          "Assorted Toppings",
-          "Brown Sugar",
-          "Butter",
-          "Chocolate Chips",
-          "Cream Cheese",
-          "Golden Raisins",
-          "Granola",
-          "Peanut Butter",
-          "Walnut",
-          "Watermelon",
-          "Spicy Sesame Furikake Cream Cheese"
-         ]
-        },
-        {
-         "label": "sauces",
-         "items": [
-          "Jam"
-         ]
-        }
-       ]
-      },
-      {
-       "name": "Sweet Spot",
-       "items": [
-        {
-         "name": "6th floor Shortbread Cookies",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
-         "main": true
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-07",
    "meals": [
@@ -2261,55 +37,24 @@
         },
         {
          "name": "Broccoli Slaw",
-         "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayonnaise*, Agave, Lemon Juice, Salt, Pepper, olive oil"
+         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayonnaise*, Agave, Lemon Juice, Salt, Pepper, olive oil, dried cranberry"
         }
        ],
        "extras": [
         {
-         "label": "bases",
+         "label": "more",
          "items": [
-          "Tortilla wrap",
           "Romaine",
           "Spring Mix",
           "Braised White Beans",
-          "Grilled Chicken",
-          "Roasted Tofu",
-          "Boiled Egg",
-          "Greens"
-         ]
-        },
-        {
-         "label": "toppings",
-         "items": [
-          "Cucumber",
-          "Shredded Carrot",
-          "Bell Pepper",
-          "Tomatoes",
-          "Blue Cheese",
-          "Parmesan",
-          "Pepper Jack",
-          "Goat Cheese",
-          "Toasted Pepita",
-          "Pepperoncini",
-          "Pickled Red Onions",
-          "Balsamic Roasted Onion",
-          "Assorted Cheeses",
-          "Assorted Toppings",
-          "Assorted Veggies",
-          "Croutons"
-         ]
-        },
-        {
-         "label": "more",
-         "items": [
           "Dates",
+          "Boiled Egg",
           "Roast Turkey",
           "Mama Lil's Peppers"
          ]
@@ -2319,8 +64,38 @@
          "items": [
           "Balsamic Dressing",
           "Caesar Dressing",
-          "Thousand Island Dressing",
-          "Minted Tomato Vinaigrette"
+          "Minted Tomato Vinaigrette",
+          "Thousand Island Dressing"
+         ]
+        },
+        {
+         "label": "bases",
+         "items": [
+          "Greens",
+          "Grilled Chicken",
+          "Roasted Tofu",
+          "Tortilla wrap"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Assorted Cheeses",
+          "Assorted Toppings",
+          "Assorted Veggies",
+          "Balsamic Roasted Onion",
+          "Bell Pepper",
+          "Blue Cheese",
+          "Croutons",
+          "Cucumber",
+          "Goat Cheese",
+          "Parmesan",
+          "Pepper Jack",
+          "Pepperoncini",
+          "Pickled Red Onions",
+          "Shredded Carrot",
+          "Toasted Pepita",
+          "Tomatoes"
          ]
         },
         {
@@ -2347,10 +122,11 @@
          "ingredients": "Red Rice, water"
         },
         {
-         "name": "Vegan Soup",
+         "name": "Corn and Pepper Soup",
          "tags": [
           "VG"
-         ]
+         ],
+         "ingredients": "Corn, Bell Pepper, Vegetable Stock, Onions, Garlic, Basil, Oregano, Lemon Juice, Olive Oil, Salt, Pepper, cornstarch"
         },
         {
          "name": "Steamed Broccoli",
@@ -2389,14 +165,14 @@
          "ingredients": "Cauliflower, Garlic, Salt, Pepper, Rice Bran Oil, Parsley"
         },
         {
-         "name": "Garlic and Herb Linguini",
+         "name": "Garlic and Herb Spaghetti",
          "tags": [
           "VG"
          ],
          "allergens": [
           "Wheat"
          ],
-         "ingredients": "Linguini Pasta, Garlic, Herbs, Lemon Juice, Water, Salt, Extra Virgin Olive oil, Rice Bran oil"
+         "ingredients": "Spaghetti Pasta, Garlic, Herbs, Lemon Juice, Water, Salt, Extra Virgin Olive oil"
         },
         {
          "name": "Steamed Zucchini with Pesto and Tomatoes",
@@ -2407,6 +183,14 @@
           "Milk"
          ],
          "ingredients": "Zucchini, Olive oil, Rice bran Oil, Parsley, Basil, Parmesan Cheese, Garlic, sundried Tomato, Sunflower seeds"
+        }
+       ],
+       "extras": [
+        {
+         "label": "sauces",
+         "items": [
+          "Alfredo Sauce"
+         ]
         }
        ]
       },
@@ -2421,61 +205,65 @@
          "ingredients": "rice, coconut, agave, Salt, Water"
         },
         {
-         "name": "Limes",
-         "tags": [
-          "VG"
-         ]
-        },
-        {
          "name": "Peanuts",
          "tags": [
           "VG"
          ],
          "allergens": [
           "Peanut"
-         ]
+         ],
+         "ingredients": "Peanuts"
         },
         {
-         "name": "Roasted Eggplant",
+         "name": "Roasted Eggplant & Cabbage",
          "tags": [
           "VG"
          ],
-         "ingredients": "Eggplant, Rice Bran Oil, Salt, Ginger, Garlic, Thai Basil, Red Chili, Vegan Fish Sauce, Tamari"
-        },
-        {
-         "name": "Massam Peanut Curried Chicken",
-         "main": true,
          "allergens": [
-          "Fish",
-          "Peanut",
           "Soy"
          ],
-         "ingredients": "Chicken, coconut milk, Carrot, potatoes, onions, Massaman curry paste ( peanuts, Vegan fish sauce, palm sugar, tamarind paste, garlic, shallots, cinnamon, cardamom, cloves, bay leaves, Rice Bran oil, lime juice) coriander (cilantro)"
+         "ingredients": "Eggplant, Cabbage, Rice Bran Oil, Salt, Ginger, Garlic, Red Chili, Vegan Fish Sauce*, Tamari*, Sugar"
         },
         {
-         "name": "Massam Peanut Curry with Tofu and Pineapple",
+         "name": "Massaman Peanut Curried Chicken",
          "main": true,
-         "tags": [
-          "VG"
-         ],
          "allergens": [
           "Peanut",
           "Soy"
          ],
-         "ingredients": "Tofu, Pineapple, coconut milk, potatoes, onions, Massaman curry paste (peanuts, Vegan fish sauce, palm sugar, tamarind paste, garlic, shallots, cinnamon, cardamom, cloves, bay leaves, Rice Bran oil, lime juice), coriander (cilantro)"
+         "ingredients": "Chicken, coconut milk, Carrot, potatoes, onions, Massaman curry paste (peanuts, Vegan fish sauce*, palm sugar, tamarind paste*, garlic, shallots, cinnamon, cardamom, cloves, bay leaves, Rice Bran oil, lime juice), cilantro"
         },
         {
-         "name": "Cucumber and Edamame Salad",
+         "name": "Massaman Peanut Curry with Tofu and Pineapple",
+         "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
+          "Peanut",
           "Soy"
          ],
-         "ingredients": "Cucumber, Edamame, Basil, Mint, Rice vinegar, Salt, Sesame seeds, Lime"
+         "ingredients": "Tofu, Pineapple, coconut milk, potatoes, onions, Massaman curry paste (peanuts, Vegan fish sauce*, palm sugar, tamarind paste*, garlic, shallots, cinnamon, cardamom, cloves, bay leaves, Rice Bran oil, lime juice), cilantro"
+        },
+        {
+         "name": "Sesame Cucumber and Edamame Salad",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Sesame",
+          "Soy"
+         ],
+         "ingredients": "Cucumber, Edamame, Sesame Seeds, Tamari*, Garlic, Shallot"
         }
        ],
        "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Limes"
+         ]
+        },
         {
          "label": "toppings",
          "items": [
@@ -2597,16 +385,16 @@
          "ingredients": "Egg"
         },
         {
-         "name": "Macrina Spinach Cheese Buns",
+         "name": "Macrina Sesame Savory Cornetto",
          "tags": [
           "V"
          ],
          "allergens": [
           "Egg",
           "Milk",
+          "Sesame",
           "Wheat"
-         ],
-         "ingredients": "spinach cheese buns"
+         ]
         }
        ],
        "extras": [
@@ -2688,6 +476,9 @@
         {
          "name": "Bean There Done That",
          "main": true,
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Milk",
           "Wheat"
@@ -2698,37 +489,36 @@
          "name": "Tofu Much to Handle",
          "main": true,
          "tags": [
-          "VG"
+          "V"
          ],
          "allergens": [
+          "Milk",
           "Soy"
          ],
          "ingredients": "Tofu, Spring Mix, Broccoli Slaw, Minted Tomato Vinaigrette, Jack Cheese, Mama Lil's peppers"
         },
         {
          "name": "Broccoli Slaw",
-         "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayo, Agave, Lemon Juice, Salt, Pepper, olive oil"
+         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayonnaise*, Agave, Lemon Juice, Salt, Pepper, olive oil, dried cranberry"
         }
        ],
        "extras": [
         {
-         "label": "bases",
+         "label": "more",
          "items": [
-          "Romaine*",
-          "Spring Mix*",
+          "Romaine",
+          "Spring Mix",
           "Braised White Beans",
-          "Greens",
+          "Dates",
           "Boiled Egg",
-          "Grilled Chicken",
-          "Roasted Tofu",
-          "Tortilla wrap"
+          "Roast Turkey",
+          "Mama Lil's Peppers"
          ]
         },
         {
@@ -2741,11 +531,12 @@
          ]
         },
         {
-         "label": "more",
+         "label": "bases",
          "items": [
-          "Dates",
-          "Roast Turkey",
-          "Mama Lil Pepper"
+          "Greens",
+          "Grilled Chicken",
+          "Roasted Tofu",
+          "Tortilla wrap"
          ]
         },
         {
@@ -2988,7 +779,18 @@
          "name": "Fruit"
         },
         {
-         "name": "Sweet Eat",
+         "name": "Hazelnut Nutella Thumbprint Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Tree nuts (hazelnut)",
+          "Wheat"
+         ],
+         "ingredients": "Butter, Sugar, Flour, eggs, Vanilla, Nutella*, Salt",
          "main": true
         }
        ]
@@ -3084,15 +886,17 @@
          ]
         },
         {
-         "name": "Macrina Spinach Cheese Buns",
+         "name": "Macrina Walnut Squash Harvest Bread",
          "tags": [
           "V"
          ],
          "allergens": [
           "Egg",
           "Milk",
+          "Tree nuts (walnut)",
           "Wheat"
-         ]
+         ],
+         "ingredients": "Walnut Squash Harvest Bread*"
         }
        ],
        "extras": [
@@ -3173,6 +977,9 @@
         {
          "name": "Bean There Done That",
          "main": true,
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Milk",
           "Wheat"
@@ -3183,37 +990,36 @@
          "name": "Tofu Much to Handle",
          "main": true,
          "tags": [
-          "VG"
+          "V"
          ],
          "allergens": [
+          "Milk",
           "Soy"
          ],
          "ingredients": "Tofu, Spring Mix, Broccoli Slaw, Minted Tomato Vinaigrette, Jack Cheese, Mama Lil's peppers"
         },
         {
          "name": "Broccoli Slaw",
-         "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayo, Agave, Lemon Juice, Salt, Pepper, olive oil"
+         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayonnaise*, Agave, Lemon Juice, Salt, Pepper, olive oil, dried cranberry"
         }
        ],
        "extras": [
         {
-         "label": "bases",
+         "label": "more",
          "items": [
-          "Romaine*",
-          "Spring Mix*",
+          "Romaine",
+          "Spring Mix",
           "Braised White Beans",
-          "Greens",
+          "Dates",
           "Boiled Egg",
-          "Grilled Chicken",
-          "Roasted Tofu",
-          "Tortilla wrap"
+          "Roast Turkey",
+          "Mama Lil's Peppers"
          ]
         },
         {
@@ -3226,11 +1032,12 @@
          ]
         },
         {
-         "label": "more",
+         "label": "bases",
          "items": [
-          "Dates",
-          "Roast Turkey",
-          "Mama Lil Pepper"
+          "Greens",
+          "Grilled Chicken",
+          "Roasted Tofu",
+          "Tortilla wrap"
          ]
         },
         {
@@ -3431,7 +1238,11 @@
          "name": "Fruit"
         },
         {
-         "name": "Sweet Eat",
+         "name": "Ube Coconut Vegan Sago Cups",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Tapioca Pearls*, Coconut, Salt, Coconut Cream, Ube Halaya*, Ube extract, Coconut Sugar",
          "main": true
         }
        ]
@@ -3526,15 +1337,18 @@
          ]
         },
         {
-         "name": "Macrina Spinach Cheese Buns",
+         "name": "Chocolate Pistachio Muffins",
          "tags": [
           "V"
          ],
          "allergens": [
           "Egg",
           "Milk",
+          "Soy",
+          "Tree nuts (pistachio)",
           "Wheat"
-         ]
+         ],
+         "ingredients": "Milk, Rice Bran Oil, Yogurt, Oil, Egg, Flour, Sugar, Baking Powder, Salt, Chocolate chips, Cardamom, Pistachios"
         }
        ],
        "extras": [
@@ -3599,6 +1413,85 @@
        ]
       }
      ]
+    },
+    {
+     "name": "Happy Hour",
+     "stations": [
+      {
+       "name": "Rotating Plate",
+       "items": [
+        {
+         "name": "Charcuterie & Cheese Board",
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Cheddar Cheese, Havarti Cheese, Brie Cheese, Prosciutto, Salami, Dates, Dijon Mustard, Pickled Red Onions (Red onion, Pickling Spice, Vinegar, Salt, Sugar), Olives"
+        },
+        {
+         "name": "Forbidden Rice & Edamame Fritter",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Forbidden Rice, Edamame, Red Onion, Vegan Cream Cheese, Gluten Free Panko, Herbs, Salt, Garlic, Rice Bran Oil, Basil, Cilantro, Pickled Red Onion (Red Onion, Pickling Spice, Vinegar, Sugar, Salt), Chili Crisp (Shallot, Ginger, Garlic, Salt, Chili, Rice Bran Oil)"
+        },
+        {
+         "name": "Mozzrella Sticks",
+         "main": true,
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Mozzrella sticks*, Agrodolce (Tomato, Onion, Garlic, Basil, Balsamic, Extra Virgin Olive OIl, salt sugar"
+        },
+        {
+         "name": "Hummus",
+         "allergens": [
+          "Sesame"
+         ],
+         "ingredients": "garbanzo beans, tahini, garlic, lemon juice, olive oil, paprika, salt and pepper"
+        },
+        {
+         "name": "Charred Green Zucchini",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "need"
+        },
+        {
+         "name": "Apple Pie Thumbprint Cookie",
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Thumbprint cookie base (butter, sugar, egg yolk, vanilla, all purpose flour, salt) Filling (apples, brown sugar, cornstarch, nutmeg, cinnamon, lemon juice)"
+        },
+        {
+         "name": "Voodoo Donuts*",
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ]
+        },
+        {
+         "name": "Apple Cake",
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Apple, Lemon Juice, Cinnamon, Sugar, All purpose flour, Baking powder, Salt, Sugar, Rice bran oil, Orange juice, vanilla extract, Eggs"
+        },
+        {
+         "name": "Apple Cinnamon Spa Water",
+         "ingredients": "apple, cinnamon, water"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -3614,6 +1507,9 @@
         {
          "name": "Bean There Done That",
          "main": true,
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Milk",
           "Wheat"
@@ -3624,37 +1520,36 @@
          "name": "Tofu Much to Handle",
          "main": true,
          "tags": [
-          "VG"
+          "V"
          ],
          "allergens": [
+          "Milk",
           "Soy"
          ],
          "ingredients": "Tofu, Spring Mix, Broccoli Slaw, Minted Tomato Vinaigrette, Jack Cheese, Mama Lil's peppers"
         },
         {
          "name": "Broccoli Slaw",
-         "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayo, Agave, Lemon Juice, Salt, Pepper, olive oil"
+         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayonnaise*, Agave, Lemon Juice, Salt, Pepper, olive oil, dried cranberry"
         }
        ],
        "extras": [
         {
-         "label": "bases",
+         "label": "more",
          "items": [
-          "Romaine*",
-          "Spring Mix*",
+          "Romaine",
+          "Spring Mix",
           "Braised White Beans",
-          "Greens",
+          "Dates",
           "Boiled Egg",
-          "Grilled Chicken",
-          "Roasted Tofu",
-          "Tortilla wrap"
+          "Roast Turkey",
+          "Mama Lil's Peppers"
          ]
         },
         {
@@ -3667,11 +1562,12 @@
          ]
         },
         {
-         "label": "more",
+         "label": "bases",
          "items": [
-          "Dates",
-          "Roast Turkey",
-          "Mama Lil Pepper"
+          "Greens",
+          "Grilled Chicken",
+          "Roasted Tofu",
+          "Tortilla wrap"
          ]
         },
         {
@@ -3889,7 +1785,17 @@
          "name": "Fruit"
         },
         {
-         "name": "Sweet Eat",
+         "name": "Chocolate Chip Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "Chocolate Chip Cookies*",
          "main": true
         }
        ]
@@ -3932,6 +1838,1700 @@
          "label": "sauces",
          "items": [
           "Sour Cream"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Continental Breakfast",
+       "items": [
+        {
+         "name": "Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Oats, water"
+        },
+        {
+         "name": "Overnight Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
+        },
+        {
+         "name": "Chia Pudding",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "coconut milk, chia seed, agave, salt"
+        },
+        {
+         "name": "Vegan Coconut Yogurt",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Plant based Coconut Yogurt"
+        },
+        {
+         "name": "Greek Yogurt",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Greek Yogurt"
+        },
+        {
+         "name": "Hard Boiled Eggs",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg"
+         ],
+         "ingredients": "Egg"
+        },
+        {
+         "name": "Seasonal Fruit",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Macrina Mini Morning Rolls",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Mini Morning Rolls*"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Sourdough",
+          "Chia Seed",
+          "Cottage Cheese",
+          "Blueberries",
+          "Canteloupe",
+          "HoneyDew",
+          "Pineapple",
+          "Gluten Free Bread",
+          "Whole Wheat Bread",
+          "Spa Water 1",
+          "Spa Water 2"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Almonds",
+          "Assorted Nuts",
+          "Assorted Spreads",
+          "Assorted Toppings",
+          "Brown Sugar",
+          "Butter",
+          "Chocolate Chips",
+          "Cream Cheese",
+          "Golden Raisins",
+          "Granola",
+          "Peanut Butter",
+          "Walnut",
+          "Watermelon",
+          "Chili Crisp Cream Cheese"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Jam"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "6th floor Shortbread Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
+         "main": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "meals": [
+    {
+     "name": "Lunch",
+     "stations": [
+      {
+       "name": "Wrap Culture",
+       "items": [
+        {
+         "name": "Bean There Done That",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Mixed greens + romaine\nWhite beans\nGrilled chicken\nTomato + cucumber + bell pepper\nPickled red onion\nParmesan\nCroutons\nBalsamic dressing"
+        },
+        {
+         "name": "Tofu Much to Handle",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Soy"
+         ],
+         "ingredients": "Tofu, Spring Mix, Broccoli Slaw, Minted Tomato Vinaigrette, Jack Cheese, Mama Lil's peppers"
+        },
+        {
+         "name": "Broccoli Slaw",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayonnaise*, Agave, Lemon Juice, Salt, Pepper, olive oil, dried cranberry"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Romaine",
+          "Spring Mix",
+          "Braised White Beans",
+          "Dates",
+          "Boiled Egg",
+          "Roast Turkey",
+          "Mama Lil's Peppers"
+         ]
+        },
+        {
+         "label": "dressings",
+         "items": [
+          "Balsamic Dressing",
+          "Caesar Dressing",
+          "Minted Tomato Vinaigrette",
+          "Thousand Island Dressing"
+         ]
+        },
+        {
+         "label": "bases",
+         "items": [
+          "Greens",
+          "Grilled Chicken",
+          "Roasted Tofu",
+          "Tortilla wrap"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Assorted Cheeses",
+          "Assorted Toppings",
+          "Assorted Veggies",
+          "Balsamic Roasted Onion",
+          "Bell Pepper",
+          "Blue Cheese",
+          "Croutons",
+          "Cucumber",
+          "Goat Cheese",
+          "Parmesan",
+          "Pepper Jack",
+          "Pepperoncini",
+          "Pickled Red Onions",
+          "Shredded Carrot",
+          "Toasted Pepita",
+          "Tomatoes"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Vegan Ranch Dressing"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Pure",
+       "items": [
+        {
+         "name": "Pan Seared Chicken",
+         "main": true,
+         "ingredients": "chicken, salt, pepper, olive oil"
+        },
+        {
+         "name": "Vegan Soup",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Herb Roasted Tofu",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "tofu, herbs, rice bran oil, salt, pepper"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Olive Oil Herbed Potato"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Red Kuri Squash"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Rotating Plate",
+       "items": [
+        {
+         "name": "Elote Esquites (Street Corn Salad)",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk"
+         ],
+         "ingredients": "corn, mayonnaise*, cayenne pepper, cilantro, lime juice*, salt, black pepper, Bell Pepper, Tajin"
+        },
+        {
+         "name": "Cilantro Lime Rice",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "rice, water, cilantro, lime juice, salt, Rice Bran oil, Onion"
+        },
+        {
+         "name": "Tex Mex Chicken Taco Lasagna",
+         "main": true,
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Ground Chicken, Onion, Garlic, Bell Pepper, Cumin, Oregano, Corn Tortilla, Rice Bran Oil, Salt, Pepper, Cheddar Cheese, Corn"
+        },
+        {
+         "name": "Sweet potato & Black Bean Lasagna",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "sweet potato, black beans*, yellow onion, garlic, cumin, coriander, cilantro, non GMO rice bran oil, salt, pepper, cheddar cheese*, jack cheese*, enchilada sauce (crushed tomato*, yellow onion, garlic, cumin, coriander, dried red chili, cornstarch, non-GMO rice bran oil), corn tortilla*"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Pico De Gallo",
+          "Queso Fresco",
+          "Shredded Lettuce"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Enchilada Sauce",
+          "Lime Crema"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "Fruit"
+        },
+        {
+         "name": "Magic Walnut Cookie Bars",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Tree nuts (walnut)",
+          "Wheat"
+         ],
+         "ingredients": "Butter, Brown Sugar, Vanilla, Eggs, Flour, Graham Cracker Crumbs*, Baking powder, Salt, White Chocolate Chips*, Chocolate Chips*, Coconut, Walnuts, Sweetened Condensed Milk*",
+         "main": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Breakfast",
+     "stations": [
+      {
+       "name": "Hot Breakfast",
+       "items": [
+        {
+         "name": "Egg and Cheese Sandwich with Green Chili Mayo",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Liquid Egg, Cheddar Cheese, Green Chili, Mayo, Cilantro, Garlic, Vegan Mayo, Lemon Juice, Salt"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Ham, Egg and Cheese Sandwich with Green Chili Mayo"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Continental Breakfast",
+       "items": [
+        {
+         "name": "Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Oats, water"
+        },
+        {
+         "name": "Overnight Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
+        },
+        {
+         "name": "Chia Pudding",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "coconut milk, chia seed, agave, salt"
+        },
+        {
+         "name": "Vegan Coconut Yogurt",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Plant based Coconut Yogurt"
+        },
+        {
+         "name": "Greek Yogurt",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Greek Yogurt"
+        },
+        {
+         "name": "Hard Boiled Eggs",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg"
+         ],
+         "ingredients": "Egg"
+        },
+        {
+         "name": "Seasonal Fruit",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Almond Visiting Cake",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Tree nuts (almond)",
+          "Wheat"
+         ],
+         "ingredients": "Almonds, Sugar, Butter, Vanilla, Eggs, Flour, Vanilla Extract, Almond Extract, Salt, Coarse Sugar"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Sourdough",
+          "Chia Seed",
+          "Cottage Cheese",
+          "Blueberries",
+          "Canteloupe",
+          "HoneyDew",
+          "Pineapple",
+          "Gluten Free Bread",
+          "Whole Wheat Bread",
+          "Spa Water 1",
+          "Spa Water 2"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Almonds",
+          "Assorted Nuts",
+          "Assorted Spreads",
+          "Assorted Toppings",
+          "Brown Sugar",
+          "Butter",
+          "Chocolate Chips",
+          "Cream Cheese",
+          "Golden Raisins",
+          "Granola",
+          "Peanut Butter",
+          "Walnut",
+          "Watermelon",
+          "Blueberry Lemon Cream Cheese"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Jam"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "6th floor Shortbread Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
+         "main": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "meals": [
+    {
+     "name": "Lunch",
+     "stations": [
+      {
+       "name": "Wrap Culture",
+       "items": [
+        {
+         "name": "Adobo You Love Me",
+         "main": true,
+         "ingredients": "NEED"
+        },
+        {
+         "name": "Tofu-ll Manila",
+         "main": true,
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "need"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Mixed greens",
+          "Romaine",
+          "Baked Sweet Potato",
+          "Pineapple",
+          "Mama Lil's Peppers"
+         ]
+        },
+        {
+         "label": "bases",
+         "items": [
+          "Flour Tortilla (12\")",
+          "Herb Tofu"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Carrots",
+          "Chicken Inasal",
+          "Corn",
+          "Cucumber",
+          "Gouda",
+          "Grilled Chicken",
+          "Hard Boiled Eggs",
+          "Mozzarella",
+          "Parmesan",
+          "Radish",
+          "Roasted Eggplant Salad",
+          "Tomatoes",
+          "Pickled Red Onion",
+          "Pepperoncini",
+          "Crouton",
+          "Toasted Coconut"
+         ]
+        },
+        {
+         "label": "dressings",
+         "items": [
+          "Vegan Ranch Dressing",
+          "Caesar Dressing",
+          "Balsamic Vinaigrette"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Filipino Adobo Dressing",
+          "Creamy Coconut Lime Dressing"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Pure",
+       "items": [
+        {
+         "name": "Quinoa",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Quinoa, Water"
+        },
+        {
+         "name": "Steamed Zucchini",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "zucchini"
+        },
+        {
+         "name": "Cauliflower Steak",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "cauliflower, salt, black pepper, non-GMO rice bran oil"
+        },
+        {
+         "name": "Mediterranean Pork Loin",
+         "main": true,
+         "ingredients": "Pork Loin, Parsley, Rosemary, Oregano, Salt, Olive Oil, Garlic"
+        },
+        {
+         "name": "Vegan Soup",
+         "tags": [
+          "VG"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Rotating Plate",
+       "items": [
+        {
+         "name": "Baked Beans",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "White Beans, molasses, dark brown sugar, Dijon, ketchup, tomato paste, apple cider vinegar, Worcestershire sauce, black pepper,  salt, onions"
+        },
+        {
+         "name": "Coleslaw",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Cabbage, Carrots, Parsley, Vegan Mayonnnaise, Apple Cider Vinegar, Salt, Sugar."
+        },
+        {
+         "name": "Pickle brined Fried Chicken",
+         "main": true,
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "chicken thigh, buttermilk, salt, pepper, paprika, oregano, onion powder, garlic powder, flour, baking powder, cayenne, cornstarch, non-gmo rice bran oil, Tapioca Starch"
+        },
+        {
+         "name": "Fried Tofu",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "tofu, flour, cayenne pepper, black pepper, salt, paprika, onion powder, garlic powder, Vegan egg, Oat Milk, Gluten Free panko, cornstarch"
+        },
+        {
+         "name": "Corn Bread",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Flour, Cornmeal, Buttermilk, Butter, Sugar, Salt, Baking powder, Eggs, Salt, baking soda, honey"
+        }
+       ],
+       "extras": [
+        {
+         "label": "sauces",
+         "items": [
+          "Alabama White Sauce"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Wok N tandoor",
+       "items": [
+        {
+         "name": "Garlic Butter Naan",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "garlic, parsley, butter, naan*"
+        },
+        {
+         "name": "Turmeric Basmati Rice",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "basmati rice, turmeric"
+        },
+        {
+         "name": "Wok Fried Broccoli",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Broccolini, garlic, salt, pepper, rice bran oil"
+        },
+        {
+         "name": "Halal Cashew Chicken Malay",
+         "main": true,
+         "allergens": [
+          "Milk",
+          "Tree nuts (cashew)"
+         ],
+         "ingredients": "Halal Chicken Thigh, Rice bran oil, Cashew, Poppy seed, green chili, american cheese, cheese curd, kasuri methi, white pepper, heavy cream, salt, ginger, garlic."
+        },
+        {
+         "name": "Chana Masala",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Black Chickpeas, Rice Bran Oil, Salt, Pepper, Ginger, Garlic, Coriander seeds, Cumin Seeds, Kashmiri Red Chili, Clove, Green Cardamom, Black Cardamom, Fennel seed, Bay Leaf, Cinnamon Sticks"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Lemon",
+          "Cilantro"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Cilantro Chutney"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "Fruit"
+        },
+        {
+         "name": "Sweet Eat",
+         "main": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Breakfast",
+     "stations": [
+      {
+       "name": "Hot Breakfast",
+       "items": [
+        {
+         "name": "Farmers Skillet",
+         "main": true,
+         "allergens": [
+          "Egg"
+         ],
+         "ingredients": "Egg, Onion, Bell Pepper, Potato, Turkey Sausage, Mushrooms, Rice bran Oil, Salt, Pepper, green onion"
+        },
+        {
+         "name": "Farmers Vegan Skillet",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Tofu, Onion, Bell Pepper, Potato, Mushrooms, Green Onion, Rice bran Oil, Salt, Pepper"
+        }
+       ]
+      },
+      {
+       "name": "Continental Breakfast",
+       "items": [
+        {
+         "name": "Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Oats, water"
+        },
+        {
+         "name": "Overnight Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
+        },
+        {
+         "name": "Chia Pudding",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "coconut milk, chia seed, agave, salt"
+        },
+        {
+         "name": "Vegan Coconut Yogurt",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Plant based Coconut Yogurt"
+        },
+        {
+         "name": "Greek Yogurt",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Greek Yogurt"
+        },
+        {
+         "name": "Hard Boiled Eggs",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg"
+         ],
+         "ingredients": "Egg"
+        },
+        {
+         "name": "Seasonal Fruit",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Macrina Spinach Cheese Buns",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ]
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Sourdough",
+          "Chia Seed",
+          "Cottage Cheese",
+          "Blueberries",
+          "Canteloupe",
+          "HoneyDew",
+          "Pineapple",
+          "Gluten Free Bread",
+          "Whole Wheat Bread",
+          "Spa Water 1",
+          "Spa Water 2"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Almonds",
+          "Assorted Nuts",
+          "Assorted Spreads",
+          "Assorted Toppings",
+          "Brown Sugar",
+          "Butter",
+          "Chocolate Chips",
+          "Cream Cheese",
+          "Golden Raisins",
+          "Granola",
+          "Peanut Butter",
+          "Walnut",
+          "Watermelon"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Jam"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "6th floor Shortbread Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
+         "main": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "meals": [
+    {
+     "name": "Lunch",
+     "stations": [
+      {
+       "name": "Wrap Culture",
+       "items": [
+        {
+         "name": "Adobo You Love Me",
+         "main": true,
+         "ingredients": "NEED"
+        },
+        {
+         "name": "Tofu-ll Manila",
+         "main": true,
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "need"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Mixed greens",
+          "Romaine",
+          "Baked Sweet Potato",
+          "Mama Lil's Peppers",
+          "Pineapple"
+         ]
+        },
+        {
+         "label": "dressings",
+         "items": [
+          "Balsamic Vinaigrette",
+          "Caesar Dressing",
+          "Vegan Ranch Dressing"
+         ]
+        },
+        {
+         "label": "bases",
+         "items": [
+          "Flour Tortilla (12\")",
+          "Herb Tofu"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Carrots",
+          "Chicken Inasal",
+          "Corn",
+          "Crouton",
+          "Cucumber",
+          "Gouda",
+          "Grilled Chicken",
+          "Hard Boiled Eggs",
+          "Mozzarella",
+          "Parmesan",
+          "Pepperoncini",
+          "Pickled Red Onion",
+          "Radish",
+          "Roasted Eggplant Salad",
+          "Toasted Coconut",
+          "Tomatoes"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Creamy Coconut Lime Dressing",
+          "Filipino Adobo Dressing"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Pure",
+       "items": [
+        {
+         "name": "Herb Tofu",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "tofu, parsley, onion, rice bran oil"
+        },
+        {
+         "name": "Smoked Chicken Thighs",
+         "main": true,
+         "ingredients": "chicken, wood chips, salt, pepper, olive oil"
+        },
+        {
+         "name": "Vegan Soup",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Brown Rice",
+         "tags": [
+          "VG"
+         ]
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Steamed Carrots"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Rotating Plate",
+       "items": [
+        {
+         "name": "Chicken Fajita",
+         "main": true,
+         "ingredients": "Chicken, Onion, Bell Pepper, Garlic, Cumin, Tajin, Lime Juice, Salt, Pepper, Parika, Guajillo Chili, Rice bran Oil,"
+        },
+        {
+         "name": "Mushroom, Pasilla Pepper & Cumin Roasted Potato Bowl",
+         "ingredients": "Onion, Bell Pepper, Portabella Mushroom, Garlic, Cumin, Rice Bran Oil, Paprika, Tajin, Lime Juice, Chili, Salt, Pepper"
+        },
+        {
+         "name": "Tortilla Chips",
+         "ingredients": "Corn Tortilla, Rice Bran Oil, Salt"
+        },
+        {
+         "name": "Lettuce"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Pico",
+          "Jalapeno"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Sour Cream",
+          "Queso Fundido"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Wok N tandoor",
+       "items": [
+        {
+         "name": "Bread Pakora",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Wheat"
+         ],
+         "ingredients": "white bread, cumin, Cardamon, Cilantro, Salt, Chaat Masala, Chickpea Flour, water, Rice Bran Oil"
+        },
+        {
+         "name": "Sweet Potato Sabzi",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Broccoli, Sweet Potato, Cumin, Turmeric, Salt, Nigella Seeds, Rice Bran Oil, Kashmiri Chili Powder, Tomato"
+        },
+        {
+         "name": "Spicy and Tangy Goan Chicken",
+         "main": true,
+         "ingredients": "Chicken Thigh, Onion, Tomato, Garlic, Ginger, Cumin, Coriander, Carrot, Potato, Peas, Black Pepper, Green Chili, Salt, Lemon Juice, Rice Bran Oil"
+        },
+        {
+         "name": "Spicy Goan Tofu",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Tofu, Onion, Tomato, Garlic, Ginger, Cumin, Coriander, Carrot, Potato, Peas, Black Pepper, Green Chili, Salt, Lemon Juice, Rice Bran Oil, Cinnamon, Turmeric, Chinese Chilis, Jaggery, Vinegar"
+        },
+        {
+         "name": "Basmati Rice",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "basmati rice, water"
+        }
+       ]
+      },
+      {
+       "name": "Hot Hands",
+       "items": [
+        {
+         "name": "Onion Rings*",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ]
+        },
+        {
+         "name": "Charred Corn Salad",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Corn, Black Bean, Onion, Garlic, Rice Bran Oil, Cumin, Paprika, Oregano, Cilantro, Roma Tomato, Olive oil, Lime Juice, Salt, Pepper"
+        },
+        {
+         "name": "French Fries*",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Turkey & Avocado Burrito",
+         "main": true,
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Turkey*, Onion, Bell Pepper, Jasmine Rice, Cumin, Paprika, Onion, Garlic, Rice Bran Oil, Avocado, Cheddar Cheese"
+        },
+        {
+         "name": "Sweet Potato & Avocado Burrito",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "sweet potato, avocado, Onion, Bell Pepper, Jasmine Rice, Cumin, Paprika, Onion, Garlic, Rice Bran Oil, Avocado, Cheddar Cheese"
+        }
+       ],
+       "extras": [
+        {
+         "label": "sauces",
+         "items": [
+          "Lime Crema"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "Fruit"
+        },
+        {
+         "name": "Sweet Eat",
+         "main": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Breakfast",
+     "stations": [
+      {
+       "name": "Hot Breakfast",
+       "items": [
+        {
+         "name": "Sausage, Egg & Cheddar on Croissant",
+         "main": true,
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "croissant*, turkey sausage, egg, cheddar"
+        },
+        {
+         "name": "Egg and cheddar on Croissant",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "Crossiant, egg, cheddar"
+        }
+       ]
+      },
+      {
+       "name": "Continental Breakfast",
+       "items": [
+        {
+         "name": "Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Oats, water"
+        },
+        {
+         "name": "Overnight Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
+        },
+        {
+         "name": "Chia Pudding",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "coconut milk, chia seed, agave, salt"
+        },
+        {
+         "name": "Vegan Coconut Yogurt",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Plant based Coconut Yogurt"
+        },
+        {
+         "name": "Greek Yogurt",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Greek Yogurt"
+        },
+        {
+         "name": "Hard Boiled Eggs",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg"
+         ],
+         "ingredients": "Egg"
+        },
+        {
+         "name": "Seasonal Fruit",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Macrina Spinach Cheese Buns",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ]
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Sourdough",
+          "Chia Seed",
+          "Cottage Cheese",
+          "Blueberries",
+          "Canteloupe",
+          "HoneyDew",
+          "Pineapple",
+          "Gluten Free Bread",
+          "Whole Wheat Bread",
+          "Spa Water 1",
+          "Spa Water 2"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Almonds",
+          "Assorted Nuts",
+          "Assorted Spreads",
+          "Assorted Toppings",
+          "Brown Sugar",
+          "Butter",
+          "Chocolate Chips",
+          "Cream Cheese",
+          "Golden Raisins",
+          "Granola",
+          "Peanut Butter",
+          "Walnut",
+          "Watermelon"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Jam"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "6th floor Shortbread Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
+         "main": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "meals": [
+    {
+     "name": "Lunch",
+     "stations": [
+      {
+       "name": "Wrap Culture",
+       "items": [
+        {
+         "name": "Adobo You Love Me",
+         "main": true,
+         "ingredients": "NEED"
+        },
+        {
+         "name": "Tofu-ll Manila",
+         "main": true,
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "need"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Mixed greens",
+          "Romaine",
+          "Baked Sweet Potato",
+          "Mama Lil's Peppers",
+          "Pineapple"
+         ]
+        },
+        {
+         "label": "dressings",
+         "items": [
+          "Balsamic Vinaigrette",
+          "Caesar Dressing",
+          "Vegan Ranch Dressing"
+         ]
+        },
+        {
+         "label": "bases",
+         "items": [
+          "Flour Tortilla (12\")",
+          "Herb Tofu"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Carrots",
+          "Chicken Inasal",
+          "Corn",
+          "Crouton",
+          "Cucumber",
+          "Gouda",
+          "Grilled Chicken",
+          "Hard Boiled Eggs",
+          "Mozzarella",
+          "Parmesan",
+          "Pepperoncini",
+          "Pickled Red Onion",
+          "Radish",
+          "Roasted Eggplant Salad",
+          "Toasted Coconut",
+          "Tomatoes"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Creamy Coconut Lime Dressing",
+          "Filipino Adobo Dressing"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Pure",
+       "items": [
+        {
+         "name": "Roasted Herb Chicken",
+         "main": true,
+         "ingredients": "Chicken, olive oil, salt, pepper, herbs"
+        },
+        {
+         "name": "Roasted Tofu",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "tofu, rice bran oil, salt, pepper"
+        },
+        {
+         "name": "Vegan Soup",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Black Beans",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "black beans, olive oil, salt, pepper"
+        },
+        {
+         "name": "Green Peas",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "peas"
+        }
+       ]
+      },
+      {
+       "name": "Rotating Plate",
+       "items": [
+        {
+         "name": "Rice Pilaf",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Wheat"
+         ],
+         "ingredients": "rice, peppers, onions, shallots, garlic, parsley, salt, pepper, olive oil, vegetable stock, orzo pasta"
+        },
+        {
+         "name": "Chicken Marbella",
+         "main": true,
+         "ingredients": "Chicken Thigh, Red Onion, Olive, Dried Apricot, Oregano, Parsley, Garlic, White Wine, Golden, lemon juice, Raisin, Rice Bran Oil, Salt, Pepper, Chicken stock"
+        },
+        {
+         "name": "Chickpea & Vegetable Tagine",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Onion, Bell Pepper, Zucchini, Garbanzo Beans, Cauliflower(Minimal), Lemon Juice, Sumac, Oregano, Coriander, Vegetable stock, Parsley, Mint, Extra Virgin Olive oil, Rice Bran Oil, Salt, Pepper"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Roasted Carrot Salad"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Wok N tandoor",
+       "items": [
+        {
+         "name": "Kearala Kadala Curry",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Black Chickpeas, Onion, Garlic, Ginger, Coconut milk, Salt"
+        },
+        {
+         "name": "Basmati Rice",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "basmati rice, water"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Cucumber Pachadi",
+          "Kerala Fish Moilee",
+          "Spiced Cauliflower"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Hot Hands",
+       "items": [
+        {
+         "name": "Chopped Salad",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Romaine lettuce, Red Cabbage, Garbanzo Bean, Tomato, Cucumber, Pickled Red Onion, Pickling Spice, Pepperoncini Peppers, Red Wine Vinegar, Oregano, Basil, Onion Powder, Salt, Black Pepper, Olive Oil, Rice Bran Oil, Basil, jalapeno, garlic powder, pickled cauliflower, carrot, garlic, cucumber, celery"
+        },
+        {
+         "name": "Broccoli and Garlic Confit Pizza",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)"
+        },
+        {
+         "name": "White Bean and Pork Pizza",
+         "main": true,
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)"
+        },
+        {
+         "name": "Cheese Pizza",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Tomato Sauce (Crushed Tomato, Olive Oil, Onion, Garlic, Basil, Oregano, Salt, Pepper) Mozzarella Cheese"
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "Fruit"
+        },
+        {
+         "name": "Sweet Eat",
+         "main": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Breakfast",
+     "stations": [
+      {
+       "name": "Hot Breakfast",
+       "items": [
+        {
+         "name": "Poached Egg",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg"
+         ],
+         "ingredients": "Egg"
+        },
+        {
+         "name": "Sesame Congee",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Sesame",
+          "Soy"
+         ],
+         "ingredients": "rice, tamari, sesame seed, water, Coconut Water"
+        },
+        {
+         "name": "Peanuts*",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Peanut"
+         ]
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Tamari and Brown Sugar Sweet Potatoes",
+          "Scallions"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Chili Oil",
+          "Chili Oil*"
          ]
         }
        ]
@@ -4071,7 +3671,7 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-17",
    "meals": [
     {
      "name": "Lunch",
@@ -4080,93 +3680,71 @@
        "name": "Wrap Culture",
        "items": [
         {
-         "name": "Bean There Done That",
+         "name": "Adobo You Love Me",
          "main": true,
-         "allergens": [
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Mixed greens + romaine\nWhite beans\nGrilled chicken\nTomato + cucumber + bell pepper\nPickled red onion\nParmesan\nCroutons\nBalsamic dressing"
+         "ingredients": "NEED"
         },
         {
-         "name": "Tofu Much to Handle",
+         "name": "Tofu-ll Manila",
          "main": true,
-         "tags": [
-          "VG"
-         ],
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Tofu, Spring Mix, Broccoli Slaw, Minted Tomato Vinaigrette, Jack Cheese, Mama Lil's peppers"
-        },
-        {
-         "name": "Broccoli Slaw",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Broccoli, Carrot, Parsley, Sunflower seeds, Vegan Mayo, Agave, Lemon Juice, Salt, Pepper, olive oil"
+         "ingredients": "need"
         }
        ],
        "extras": [
         {
-         "label": "bases",
+         "label": "more",
          "items": [
-          "Romaine*",
-          "Spring Mix*",
-          "Braised White Beans",
-          "Greens",
-          "Boiled Egg",
-          "Grilled Chicken",
-          "Roasted Tofu",
-          "Tortilla wrap"
+          "Mixed greens",
+          "Romaine",
+          "Baked Sweet Potato",
+          "Mama Lil's Peppers",
+          "Pineapple"
          ]
         },
         {
          "label": "dressings",
          "items": [
-          "Balsamic Dressing",
+          "Balsamic Vinaigrette",
           "Caesar Dressing",
-          "Minted Tomato Vinaigrette",
-          "Thousand Island Dressing"
+          "Vegan Ranch Dressing"
          ]
         },
         {
-         "label": "more",
+         "label": "bases",
          "items": [
-          "Dates",
-          "Roast Turkey",
-          "Mama Lil Pepper"
+          "Flour Tortilla (12\")",
+          "Herb Tofu"
          ]
         },
         {
          "label": "toppings",
          "items": [
-          "Assorted Cheeses",
-          "Assorted Toppings",
-          "Assorted Veggies",
-          "Balsamic Roasted Onion",
-          "Bell Pepper",
-          "Blue Cheese",
-          "Croutons",
+          "Carrots",
+          "Chicken Inasal",
+          "Corn",
+          "Crouton",
           "Cucumber",
-          "Goat Cheese",
+          "Gouda",
+          "Grilled Chicken",
+          "Hard Boiled Eggs",
+          "Mozzarella",
           "Parmesan",
-          "Pepper Jack",
           "Pepperoncini",
-          "Pickled Red Onions",
-          "Shredded Carrot",
-          "Toasted Pepita",
+          "Pickled Red Onion",
+          "Radish",
+          "Roasted Eggplant Salad",
+          "Toasted Coconut",
           "Tomatoes"
          ]
         },
         {
          "label": "sauces",
          "items": [
-          "Vegan Ranch Dressing"
+          "Creamy Coconut Lime Dressing",
+          "Filipino Adobo Dressing"
          ]
         }
        ]
@@ -4175,9 +3753,12 @@
        "name": "Pure",
        "items": [
         {
-         "name": "Pan Seared Chicken",
+         "name": "Herb Roasted Shrimp",
          "main": true,
-         "ingredients": "chicken, salt, pepper, olive oil"
+         "allergens": [
+          "Shellfish (shrimp)"
+         ],
+         "ingredients": "shrimp, olive oil, herbs, lemon juice, salt"
         },
         {
          "name": "Vegan Soup",
@@ -4186,28 +3767,25 @@
          ]
         },
         {
-         "name": "Herb Roasted Tofu",
-         "main": true,
+         "name": "Thai Red Rice",
          "tags": [
           "VG"
          ],
-         "allergens": [
-          "Soy"
+         "ingredients": "Red Rice, water"
+        },
+        {
+         "name": "Cauliflower",
+         "tags": [
+          "VG"
          ],
-         "ingredients": "tofu, herbs, rice bran oil, salt, pepper"
+         "ingredients": "Cauliflower"
         }
        ],
        "extras": [
         {
-         "label": "more",
-         "items": [
-          "Olive Oil Herbed Potato"
-         ]
-        },
-        {
          "label": "toppings",
          "items": [
-          "Red Kuri Squash"
+          "Cabbage Steaks with Garbanzo Beans"
          ]
         }
        ]
@@ -4216,57 +3794,487 @@
        "name": "Rotating Plate",
        "items": [
         {
-         "name": "Elote Esquites (Street Corn Salad)",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg",
-          "Milk"
-         ],
-         "ingredients": "corn, mayonnaise*, cayenne pepper, cilantro, lime juice*, salt, black pepper, Bell Pepper, Tajin"
-        },
-        {
-         "name": "Cilantro Lime Rice",
+         "name": "Curtido",
          "tags": [
           "VG"
          ],
-         "ingredients": "rice, water, cilantro, lime juice, salt, Rice Bran oil, Onion"
+         "ingredients": "Cabbage, Carrot, Red Onion, Salt, Vinegar"
         },
         {
-         "name": "Tex Mex Chicken Taco Lasagna",
+         "name": "Peanut Sesame Salvadorian Pork Guisado",
          "main": true,
          "allergens": [
-          "Milk"
+          "Peanut",
+          "Sesame",
+          "Soy"
          ],
-         "ingredients": "Ground Chicken, Onion, Garlic, Bell Pepper, Cumin, Oregano, Corn Tortilla, Rice Bran Oil, Salt, Pepper, Cheddar Cheese, Corn"
+         "ingredients": "Pork Butt, Onion, Garlic, Oregano, Pepita, Guajillo Chili, Pepita, Cumin, Worcestershire sauce, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, Chayote, White"
         },
         {
-         "name": "Sweet potato & Black Bean Lasagna",
-         "main": true,
+         "name": "Roasted Plantains",
          "tags": [
-          "V"
+          "VG"
          ],
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "sweet potato, black beans*, yellow onion, garlic, cumin, coriander, cilantro, non GMO rice bran oil, salt, pepper, cheddar cheese*, jack cheese*, enchilada sauce (crushed tomato*, yellow onion, garlic, cumin, coriander, dried red chili, cornstarch, non-GMO rice bran oil), corn tortilla*"
+         "ingredients": "NEED"
         }
        ],
        "extras": [
         {
          "label": "toppings",
          "items": [
-          "Pico De Gallo",
-          "Queso Fresco",
-          "Shredded Lettuce"
+          "Pan Frances",
+          "Sesame Peanut Tomato Braised Beans"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Wok N tandoor",
+       "items": [
+        {
+         "name": "Kachumber Salad",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Cucumber, red Onion, Roma Tomato, Green chili, Cilantro, Lime Juice, Cumin, Salt, Pepper, Chaat Masala*"
+        },
+        {
+         "name": "Chili Garlic Fried Rice",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Bell Pepper, Onion, Carrot, Tamari*, Green Chili Sauce*, Vinegar, MSG, Salt, Rice Bran Oil"
+        },
+        {
+         "name": "Chili Cauliflower",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Cauliflower, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil"
+        },
+        {
+         "name": "Mushroom Chili",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Shiitake mushroom, Button Mushroom, Tamari*, Green Chili Sauce, Red Chili Sauce, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil"
+        },
+        {
+         "name": "Halal Chili Chicken",
+         "main": true,
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Halal Chicken Thigh, Onion, Bell Pepper, Green Chili, Cilantro, Scallion, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil"
+        },
+        {
+         "name": "Vegetable Manchurian",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Celery, Cabbage, Carrots, Onion, white pepper, Salt, Black Pepper, Cornstarch, Rice Flour, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Cilantro Mint Chutney"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Hot Hands",
+       "items": [
+        {
+         "name": "Chopped Salad",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "romaine lettuce, raddichio, garbanzo beans, tomato, pickled red onion, pepperoncini peppers, red wine vinegar, garlic, oregano, basil, onion powder, salt, black pepper, olive oil"
+        },
+        {
+         "name": "Vegetarian Bialy",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)"
+        },
+        {
+         "name": "Bialy",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)"
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "Fruit"
+        },
+        {
+         "name": "Sweet Eat",
+         "main": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Breakfast",
+     "stations": [
+      {
+       "name": "Hot Breakfast",
+       "items": [
+        {
+         "name": "Breakfast baguette with Pesto, \"Tofu Egg\" & Swiss Cheese",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Soy",
+          "Tree nuts (almond)"
+         ],
+         "ingredients": "Baguette ,Tofu, butter, salt, pepper, swiss cheese, pesto (pistachio, basil, spinach, olive oil, parmesan cheese, Almond, sunflower seeds, garlic) potato"
+        },
+        {
+         "name": "Breakfast Baguette with Pesto, Egg, Swiss Cheese",
+         "main": true,
+         "allergens": [
+          "Soy",
+          "Tree nuts (almond)"
+         ],
+         "ingredients": "Baguette, liquid egg*, butter, salt, pepper, swiss cheese, pesto (pistachio, basil, spinach, olive oil, parmesan cheese, Almond, sunflower seeds, garlic), Salami (pork), Potato"
+        }
+       ]
+      },
+      {
+       "name": "Continental Breakfast",
+       "items": [
+        {
+         "name": "Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Oats, water"
+        },
+        {
+         "name": "Overnight Oats",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Rolled Oats, Coconut Milk, Vanilla, Agave, Salt"
+        },
+        {
+         "name": "Chia Pudding",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "coconut milk, chia seed, agave, salt"
+        },
+        {
+         "name": "Vegan Coconut Yogurt",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Plant based Coconut Yogurt"
+        },
+        {
+         "name": "Greek Yogurt",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Greek Yogurt"
+        },
+        {
+         "name": "Hard Boiled Eggs",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg"
+         ],
+         "ingredients": "Egg"
+        },
+        {
+         "name": "Seasonal Fruit",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Macrina Spinach Cheese Buns",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ]
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Sourdough",
+          "Chia Seed",
+          "Cottage Cheese",
+          "Blueberries",
+          "Canteloupe",
+          "HoneyDew",
+          "Pineapple",
+          "Gluten Free Bread",
+          "Whole Wheat Bread",
+          "Spa Water 1",
+          "Spa Water 2"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Almonds",
+          "Assorted Nuts",
+          "Assorted Spreads",
+          "Assorted Toppings",
+          "Brown Sugar",
+          "Butter",
+          "Chocolate Chips",
+          "Cream Cheese",
+          "Golden Raisins",
+          "Granola",
+          "Peanut Butter",
+          "Walnut",
+          "Watermelon"
          ]
         },
         {
          "label": "sauces",
          "items": [
-          "Enchilada Sauce",
-          "Lime Crema"
+          "Jam"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Sweet Spot",
+       "items": [
+        {
+         "name": "6th floor Shortbread Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Flour, Butter, Sugar, Eggs, Baking Powder",
+         "main": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "meals": [
+    {
+     "name": "Lunch",
+     "stations": [
+      {
+       "name": "Wrap Culture",
+       "items": [
+        {
+         "name": "Adobo You Love Me",
+         "main": true,
+         "ingredients": "NEED"
+        },
+        {
+         "name": "Tofu-ll Manila",
+         "main": true,
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "need"
+        }
+       ],
+       "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Mixed greens",
+          "Romaine",
+          "Baked Sweet Potato",
+          "Mama Lil's Peppers",
+          "Pineapple"
+         ]
+        },
+        {
+         "label": "dressings",
+         "items": [
+          "Balsamic Vinaigrette",
+          "Caesar Dressing",
+          "Vegan Ranch Dressing"
+         ]
+        },
+        {
+         "label": "bases",
+         "items": [
+          "Flour Tortilla (12\")",
+          "Herb Tofu"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Carrots",
+          "Chicken Inasal",
+          "Corn",
+          "Crouton",
+          "Cucumber",
+          "Gouda",
+          "Grilled Chicken",
+          "Hard Boiled Eggs",
+          "Mozzarella",
+          "Parmesan",
+          "Pepperoncini",
+          "Pickled Red Onion",
+          "Radish",
+          "Roasted Eggplant Salad",
+          "Toasted Coconut",
+          "Tomatoes"
+         ]
+        },
+        {
+         "label": "sauces",
+         "items": [
+          "Creamy Coconut Lime Dressing",
+          "Filipino Adobo Dressing"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Pure",
+       "items": [
+        {
+         "name": "Roasted Mushrooms",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "mushrooms, olive oil, salt"
+        },
+        {
+         "name": "Grilled Chicken Breast",
+         "main": true,
+         "ingredients": "chicken breast, kosher salt, Olive oil, Pepper"
+        },
+        {
+         "name": "Vegan Soup",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Broccoli",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "broccoli, olive oil, salt, pepper"
+        },
+        {
+         "name": "Lentil Salad",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "lentils, apple, celery, parsley, olive oil, lemon juice, herbs, toasted Pepitas, salt, pepper"
+        }
+       ]
+      },
+      {
+       "name": "Rotating Plate",
+       "items": [
+        {
+         "name": "Cucumber Salad",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Cucumber, Dill, Garlic, Vinegar, Salt"
+        },
+        {
+         "name": "Egg Noodles*",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Wheat"
+         ]
+        },
+        {
+         "name": "Chicken Paprikash",
+         "main": true,
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Chicken Thigh, rice bran oil, Paprika, Bell Pepper, Salt, Pepper, Butter, Onion, Garlic, Flour, Paprika, Crushed Tomatoes, Chicken Drippings, Salt, Pepper, Sour Cream, Parsley, Paprika"
+        },
+        {
+         "name": "Tofu Paprikash",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "Tofu, rice bran oil, Paprika, bell pepper, salt, pepper, vegan butter, onion, garlic, flour, crushed tomatoes, vegetable stock, oat milk, parsley, paprika"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Braised Cabbage",
+          "Dill Sour Cream"
          ]
         }
        ]
@@ -4292,24 +4300,23 @@
        "name": "Hot Breakfast",
        "items": [
         {
-         "name": "Egg and Cheese Sandwich with Green Chili Mayo",
+         "name": "Scallion Pancakes with Scrambled Eggs and Chili Crisp",
          "main": true,
          "tags": [
           "V"
          ],
          "allergens": [
           "Egg",
-          "Milk",
           "Wheat"
          ],
-         "ingredients": "Liquid Egg, Cheddar Cheese, Green Chili, Mayo, Cilantro, Garlic, Vegan Mayo, Lemon Juice, Salt"
+         "ingredients": "need"
         }
        ],
        "extras": [
         {
          "label": "toppings",
          "items": [
-          "Ham, Egg and Cheese Sandwich with Green Chili Mayo"
+          "Scallion Pancakes with Chinese Sausage and Eggs"
          ]
         }
        ]
