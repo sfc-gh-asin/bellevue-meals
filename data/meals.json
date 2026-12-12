@@ -1,6 +1,6 @@
 {
  "location": "Bellevue",
- "updated": "2026-12-11T07:03:16+00:00",
+ "updated": "2026-12-12T06:59:58+00:00",
  "days": [
   {
    "date": "2026-12-07",
@@ -2170,17 +2170,21 @@
          "ingredients": "tofu, herbs, rice bran oil, salt, pepper"
         },
         {
-         "name": "Olive Oil Herbed Potato",
+         "name": "Herbed Potato",
          "tags": [
           "VG"
          ],
          "ingredients": "yellow potatoes, herbs, olive oil, salt, pepper"
         },
         {
-         "name": "Vegan Soup",
+         "name": "Miso Soup",
          "tags": [
           "VG"
-         ]
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "miso, wakame, tofu, green onion, water"
         }
        ],
        "extras": [
@@ -2201,10 +2205,10 @@
          "allergens": [
           "Milk"
          ],
-         "ingredients": "Ground Chicken, Onion, Garlic, Bell Pepper, Cumin, Oregano, Corn Tortilla, Rice Bran Oil, Salt, Pepper, Cheddar Cheese, Corn"
+         "ingredients": "Ground Chicken, yellow onion, garlic, cumin, coriander, cilantro, non GMO rice bran oil, salt, pepper, cheddar cheese*, mozzerella cheese*, enchilada sauce (crushed tomato*, yellow onion, garlic, cumin, coriander, dried red chili, cornstarch, non-GMO rice bran oil), corn tortilla*"
         },
         {
-         "name": "Sweet potato & Black Bean Lasagna",
+         "name": "Sweet Potato & Black Bean Taco Lasagna",
          "main": true,
          "tags": [
           "V"
@@ -2212,7 +2216,7 @@
          "allergens": [
           "Milk"
          ],
-         "ingredients": "sweet potato, black beans*, yellow onion, garlic, cumin, coriander, cilantro, non GMO rice bran oil, salt, pepper, cheddar cheese*, jack cheese*, enchilada sauce (crushed tomato*, yellow onion, garlic, cumin, coriander, dried red chili, cornstarch, non-GMO rice bran oil), corn tortilla*"
+         "ingredients": "sweet potato, black beans*, yellow onion, garlic, cumin, coriander, cilantro, non GMO rice bran oil, salt, pepper, cheddar cheese*, mozzerella cheese*, enchilada sauce (crushed tomato*, yellow onion, garlic, cumin, coriander, dried red chili, cornstarch, non-GMO rice bran oil), corn tortilla*"
         },
         {
          "name": "Elote Esquites (Street Corn Salad)",
@@ -2223,21 +2227,21 @@
           "Egg",
           "Milk"
          ],
-         "ingredients": "corn, mayonnaise*, cayenne pepper, cilantro, lime juice*, salt, black pepper, Bell Pepper, Tajin"
+         "ingredients": "corn, mayonnaise*, cayenne pepper, paprika, cojita cheese, jalapeno, cilantro, lime juice*, salt, black pepper, Bell Pepper, Tajin, lime zest"
         },
         {
          "name": "Cilantro Lime Rice",
          "tags": [
           "VG"
          ],
-         "ingredients": "rice, water, cilantro, lime juice, salt, Rice Bran oil, Onion"
+         "ingredients": "rice, water, cilantro, lime juice, salt, Rice Bran oil, Onion, lime zest"
         }
        ],
        "extras": [
         {
          "label": "toppings",
          "items": [
-          "Shredded Lettuce",
+          "Shredded Romaine Lettuce",
           "Pico De Gallo",
           "Queso Fresco"
          ]
@@ -2690,7 +2694,7 @@
          "allergens": [
           "Egg"
          ],
-         "ingredients": "Egg, Onion, Bell Pepper, Potato, Turkey Sausage, Mushrooms, Rice bran Oil, Salt, Pepper, green onion"
+         "ingredients": "Egg, Onion, Bell Pepper, Potato, Turkey Sausage, Mushrooms, Rice bran Oil, Salt, Pepper, green onion, Kale"
         },
         {
          "name": "Farmers Vegan Skillet",
@@ -2701,7 +2705,7 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Tofu, Onion, Bell Pepper, Potato, Mushrooms, Green Onion, Rice bran Oil, Salt, Pepper"
+         "ingredients": "Tofu, Onion, Bell Pepper, Potato, Mushrooms, Green Onion, Rice bran Oil, Salt, Pepper, Kale"
         }
        ]
       },
@@ -2763,7 +2767,7 @@
          ]
         },
         {
-         "name": "Macrina Spinach Cheese Buns",
+         "name": "Macrina Raspberry Lemon Coffee Cake",
          "tags": [
           "V"
          ],
@@ -2787,8 +2791,8 @@
           "Pineapple",
           "Gluten Free Bread",
           "Whole Wheat Bread",
-          "Spa Water 1",
-          "Spa Water 2"
+          "Honeydew, Cucumber, Green Apple",
+          "Cantaloupe, Pineapple, Ginger"
          ]
         },
         {
@@ -3280,7 +3284,7 @@
          ]
         },
         {
-         "name": "Macrina Spinach Cheese Buns",
+         "name": "Macrina Mini Vegan Chocolate Berry Muffins",
          "tags": [
           "V"
          ],
@@ -4347,7 +4351,7 @@
          ]
         },
         {
-         "name": "Macrina Spinach Cheese Buns",
+         "name": "Macrina Chocolate Cornetto",
          "tags": [
           "V"
          ],
