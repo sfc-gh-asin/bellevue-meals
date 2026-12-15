@@ -1,6 +1,6 @@
 {
  "location": "Bellevue",
- "updated": "2026-12-14T08:56:27+00:00",
+ "updated": "2026-12-15T11:18:04+00:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -14,11 +14,20 @@
         {
          "name": "Adobo You Love Me",
          "main": true,
-         "ingredients": "English cucumber, red onion, shredded carrots, scallions, cilantro, toasted garlic, Filipino adobo dressing."
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "English cucumber, red onion, shredded carrots, scallions, cilantro, toasted garlic, Filipino adobo dressing"
         },
         {
          "name": "Tofu-ll Manila",
          "main": true,
+         "tags": [
+          "VG"
+         ],
          "allergens": [
           "Soy"
          ],
@@ -89,6 +98,19 @@
        "name": "Pure",
        "items": [
         {
+         "name": "Mediterranean Pork Loin",
+         "main": true,
+         "ingredients": "Pork Loin, Parsley, Rosemary, Oregano, Salt, Olive Oil, Garlic"
+        },
+        {
+         "name": "Cauliflower Steak",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "cauliflower, salt, black pepper, Olive Oil"
+        },
+        {
          "name": "Quinoa",
          "tags": [
           "VG"
@@ -103,29 +125,30 @@
          "ingredients": "zucchini"
         },
         {
-         "name": "Cauliflower Steak",
-         "main": true,
+         "name": "Cauliflower Veloute",
          "tags": [
           "VG"
          ],
-         "ingredients": "cauliflower, salt, black pepper, non-GMO rice bran oil"
-        },
-        {
-         "name": "Mediterranean Pork Loin",
-         "main": true,
-         "ingredients": "Pork Loin, Parsley, Rosemary, Oregano, Salt, Olive Oil, Garlic"
-        },
-        {
-         "name": "Vegan Soup",
-         "tags": [
-          "VG"
-         ]
+         "ingredients": "cauliflower, olive oil, salt, pepper, garlic confit, rice bran oil, crispy garlic, oat milk"
         }
        ]
       },
       {
        "name": "Rotating Plate",
        "items": [
+        {
+         "name": "Chicken Marbella (contains alcohol)",
+         "main": true,
+         "ingredients": "Chicken Thigh, Red Onion, Olive, Dried Apricot, Oregano, Parsley, Garlic, White Wine, Golden Raisin, lemon juice, Rice Bran Oil, Salt, Pepper, Chicken stock **Contains Alcohol**"
+        },
+        {
+         "name": "Chickpea & Vegetable Tagine",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Onion, Bell Pepper, Zucchini, Garbanzo Beans, Cauliflower, Lemon Juice, Sumac, Oregano, Coriander, Vegetable stock, Parsley, Mint, Extra Virgin Olive oil, Rice Bran Oil, Salt, Pepper"
+        },
         {
          "name": "Rice Pilaf",
          "tags": [
@@ -134,20 +157,7 @@
          "allergens": [
           "Wheat"
          ],
-         "ingredients": "rice, peppers, onions, shallots, garlic, parsley, salt, pepper, olive oil, vegetable stock, orzo pasta"
-        },
-        {
-         "name": "Chicken Marbella",
-         "main": true,
-         "ingredients": "Chicken Thigh, Red Onion, Olive, Dried Apricot, Oregano, Parsley, Garlic, White Wine, Golden, lemon juice, Raisin, Rice Bran Oil, Salt, Pepper, Chicken stock"
-        },
-        {
-         "name": "Chickpea & Vegetable Tagine",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Onion, Bell Pepper, Zucchini, Garbanzo Beans, Cauliflower(Minimal), Lemon Juice, Sumac, Oregano, Coriander, Vegetable stock, Parsley, Mint, Extra Virgin Olive oil, Rice Bran Oil, Salt, Pepper"
+         "ingredients": "rice, peppers, onions, garlic, parsley, salt, pepper, olive oil, vegetable stock, orzo pasta"
         }
        ],
        "extras": [
@@ -163,17 +173,21 @@
        "name": "Wok N tandoor",
        "items": [
         {
-         "name": "Garlic Butter Naan",
-         "tags": [
-          "V"
-         ],
+         "name": "Halal Cashew Chicken Malay",
+         "main": true,
          "allergens": [
-          "Egg",
           "Milk",
-          "Soy",
-          "Wheat"
+          "Tree nuts (cashew)"
          ],
-         "ingredients": "garlic, parsley, butter, naan*"
+         "ingredients": "Halal Chicken Thigh, Rice bran oil, Cashew, Poppy seed, green chili, american cheese, cheese curd, kasuri methi*, white pepper, heavy cream, salt, ginger, garlic, onions"
+        },
+        {
+         "name": "Chana Masala",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Black Chickpeas, Rice Bran Oil, Salt, Pepper, Ginger, Garlic, Coriander seeds, Tomatoes, Cumin Seeds, Kashmiri Red Chili, Clove, Green Cardamom, Black Cardamom, Fennel seed, Bay Leaf, Cinnamon Sticks"
         },
         {
          "name": "Turmeric Basmati Rice",
@@ -190,35 +204,31 @@
          "ingredients": "Broccolini, garlic, salt, pepper, rice bran oil"
         },
         {
-         "name": "Halal Cashew Chicken Malay",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Tree nuts (cashew)"
-         ],
-         "ingredients": "Halal Chicken Thigh, Rice bran oil, Cashew, Poppy seed, green chili, american cheese, cheese curd, kasuri methi, white pepper, heavy cream, salt, ginger, garlic."
-        },
-        {
-         "name": "Chana Masala",
-         "main": true,
+         "name": "Garlic Butter Naan",
          "tags": [
-          "VG"
+          "V"
          ],
-         "ingredients": "Black Chickpeas, Rice Bran Oil, Salt, Pepper, Ginger, Garlic, Coriander seeds, Cumin Seeds, Kashmiri Red Chili, Clove, Green Cardamom, Black Cardamom, Fennel seed, Bay Leaf, Cinnamon Sticks"
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "garlic, parsley, butter, naan*"
         }
        ],
        "extras": [
+        {
+         "label": "sauces",
+         "items": [
+          "Cilantro Chutney"
+         ]
+        },
         {
          "label": "more",
          "items": [
           "Lemon",
           "Cilantro"
-         ]
-        },
-        {
-         "label": "sauces",
-         "items": [
-          "Cilantro Chutney"
          ]
         }
        ]
@@ -230,7 +240,17 @@
          "name": "Fruit"
         },
         {
-         "name": "Sweet Eat",
+         "name": "Double Chocolate Chip Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "Double Chocolate Chip Cookies*",
          "main": true
         }
        ]
@@ -403,53 +423,83 @@
        "name": "Rotating Plate",
        "items": [
         {
-         "name": "Fried Chicken with Cranberry pepper Jelly",
+         "name": "Fried Sesame Chicken with Cranberry pepper Jelly",
          "main": true,
          "allergens": [
+          "Milk",
           "Sesame",
           "Soy"
          ],
-         "ingredients": "chicken, Buttermilk, Onion Powder, garlic Powder, Paprika, Salt, Cornstarch, Pepper, Cranberry, Sugar, Lemon Juice, Bell Pepper, Gochugaru, Vinegar"
+         "ingredients": "chicken, Buttermilk, Onion Powder, garlic Powder, Paprika, Salt, Cornstarch, Pepper,"
         },
         {
-         "name": "Charcuterie & Cheese Board",
-         "allergens": [
-          "Milk"
-         ],
-         "ingredients": "Cheddar Cheese, Havarti Cheese, Brie Cheese, Prosciutto, Salami, Dates, Dijon Mustard, Pickled Red Onions (Red onion, Pickling Spice, Vinegar, Salt, Sugar), Olives"
+         "name": "Charcuterie Board",
+         "ingredients": "Prosciutto, Salami, Spicy Salami, Butternut Squash Moustarda (Mustard, Butternut Squash, Coriander, Parsley, Vinegar) Pickles, Artichoke Saald (Artichoke, Parsley, Lemon Juice, Red Pepper flakes)"
         },
         {
          "name": "Polenta with Mushroom Ragu",
          "tags": [
           "VG"
          ],
-         "ingredients": "Polenta, Vegan Butter, Oat Milk, Vegetable stock, Vegan Cream Cheese, Garlic confit, Herbs, Olive Oil, Salt, Pepper, Mushroom, Shallot, Rosemary, Truffle Oil"
+         "allergens": [
+          "Milk",
+          "Soy"
+         ],
+         "ingredients": "Polenta, Vegan Butter, Heavy Cream, Vegetable stock, Parmesan Cheese, Garlic confit, Herbs, Olive Oil, Salt, Pepper, Mushroom, Shallot, Rosemary, Truffle Oil"
         },
         {
          "name": "Banh Mi Slider",
+         "tags": [
+          "VG"
+         ],
          "allergens": [
           "Soy",
           "Wheat"
          ],
-         "ingredients": "Tofu, Slider Roll*, Pomegranate Molasses, Gochujang, Ketchup, Onion, Brown Sugar, Chinese five spice*  Rice wine vinegar, Cucumber, Scallion, Mint, Cilantro,"
+         "ingredients": "Tofu, Slider Roll*, Pomegranate Molasses, Gochujang, Ketchup, Onion, Brown Sugar, Chinese five spice*  Rice wine vinegar, Cucumber, Scallion, Mint, Cilantro, Pickled Carrot & Daikon"
         },
         {
          "name": "Eggnog Cheesecake",
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Milk",
           "Wheat"
          ],
-         "ingredients": "Cream Cheese, Eggnog, Vanilla, Cinnamon, Lemon Juice, Mascarpone Cheese, Heavy Cream, Pomegranate seeds, Biscoff Cookie*"
+         "ingredients": "Cream Cheese, Butter, Sugar, Eggnog, Vanilla, Cinnamon, Lemon Juice, Lemon Zest, Mascarpone Cheese, Heavy Cream, Biscoff Cookie*"
         },
         {
          "name": "Peppermint Bark",
+         "tags": [
+          "V"
+         ],
          "allergens": [
-          "Egg",
           "Milk",
-          "Tree nuts (almond)",
+          "Soy",
           "Wheat"
          ],
-         "ingredients": "Chocolate, Peppermint, Salt, Sugar"
+         "ingredients": "Chocolate, Peppermint, Peppermint Candy, Salt, Sugar, Biscoff Cookie*, white chocolate chips, sprinkles*"
+        },
+        {
+         "name": "Cheese Board",
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Brie, Cheddar Cheese, Pepper jack Cheese, Smoked Gouda Cheese, Dates, Honey, Dried Apricot"
+        },
+        {
+         "name": "Apple Cider Spritzer",
+         "ingredients": "Apple Cider, Cinnamon, Apple, Agave, Soda water"
+        },
+        {
+         "name": "DEVILEd Eggs",
+         "main": true,
+         "allergens": [
+          "Egg",
+          "Soy"
+         ],
+         "ingredients": "Egg, Dijon Mustard, Vegan Mayo, Herbs, Lemon Juice, Salt, Pepper, Olive oil"
         }
        ],
        "extras": [
@@ -457,7 +507,8 @@
          "label": "toppings",
          "items": [
           "Caramelized Butternut Squash Crostini",
-          "Holiday Chivda"
+          "Holiday Cashew Chivda",
+          "Cranberry Pepper Jelly"
          ]
         },
         {
@@ -620,8 +671,7 @@
         {
          "label": "toppings",
          "items": [
-          "Pico",
-          "Jalapeno"
+          "Radish"
          ]
         },
         {
@@ -742,7 +792,12 @@
          "name": "Fruit"
         },
         {
-         "name": "Sweet Eat",
+         "name": "Rice Krispy Treats",
+         "allergens": [
+          "Milk",
+          "Soy"
+         ],
+         "ingredients": "Rice Krispy Cereal, butter, marshmallows (may contain Animal Byproduct), salt, vanilla",
          "main": true
         }
        ]
@@ -773,6 +828,7 @@
           "V"
          ],
          "allergens": [
+          "Egg",
           "Milk",
           "Soy",
           "Wheat"
@@ -841,13 +897,9 @@
         {
          "name": "Macrina Mini Vegan Chocolate Berry Muffins",
          "tags": [
-          "V"
+          "VG"
          ],
-         "allergens": [
-          "Egg",
-          "Milk",
-          "Wheat"
-         ]
+         "ingredients": "Vegan Chocolate Berry Muffins*"
         }
        ],
        "extras": [
@@ -1196,14 +1248,14 @@
          "ingredients": "White Beans, molasses, dark brown sugar, Dijon, ketchup, tomato paste, apple cider vinegar, Worcestershire sauce, black pepper,  salt, onions"
         },
         {
-         "name": "Coleslaw",
+         "name": "Swiss Chard",
          "tags": [
           "VG"
          ],
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Cabbage, Carrots, Parsley, Vegan Mayonnnaise, Apple Cider Vinegar, Salt, Sugar."
+         "ingredients": "Swiss Chard, Lemon Juice, Olive oil, Salt"
         },
         {
          "name": "Pickle brined Fried Chicken",
@@ -1215,7 +1267,7 @@
          "ingredients": "chicken thigh, buttermilk, salt, pepper, paprika, oregano, onion powder, garlic powder, flour, baking powder, cayenne, cornstarch, non-gmo rice bran oil, Tapioca Starch"
         },
         {
-         "name": "Fried Tofu",
+         "name": "BBq'd Tofu Steaks",
          "main": true,
          "tags": [
           "VG"
@@ -1224,7 +1276,7 @@
           "Soy",
           "Wheat"
          ],
-         "ingredients": "tofu, flour, cayenne pepper, black pepper, salt, paprika, onion powder, garlic powder, Vegan egg, Oat Milk, Gluten Free panko, cornstarch"
+         "ingredients": "Cauliflower, Paprika, Onion Powdre, Garlic Powder, Chili Powder, Pparika, CXumin, Cayenne, Salt, Pepepr, Rice Bran OIl, BBq Sauce*"
         },
         {
          "name": "Corn Bread",
