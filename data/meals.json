@@ -1,6 +1,6 @@
 {
  "location": "Bellevue",
- "updated": "2026-12-16T06:56:27+00:00",
+ "updated": "2026-12-16T22:08:12+00:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -1269,7 +1269,7 @@
         {
          "name": "Roasted Herb Chicken",
          "main": true,
-         "ingredients": "Chicken, olive oil, salt, pepper, herbs"
+         "ingredients": "Chicken, olive oil, salt, pepper,Thyme, Dill, Rosemary"
         },
         {
          "name": "Roasted Tofu",
@@ -1280,13 +1280,7 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "tofu, rice bran oil, salt, pepper"
-        },
-        {
-         "name": "Vegan Soup",
-         "tags": [
-          "VG"
-         ]
+         "ingredients": "tofu, olive oil, salt, pepper"
         },
         {
          "name": "Black Beans",
@@ -1296,11 +1290,26 @@
          "ingredients": "black beans, olive oil, salt, pepper, lemon juice, parsley"
         },
         {
-         "name": "Green Peas",
+         "name": "Curry Squash Soup",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Butternut Squash, Apple Cider Reduction, olive oil, salt, pepper, vegetable stock, curry powder*, kashmiri chili powder, turmeric, Garam masala*, cornstarch"
+        },
+        {
+         "name": "Steamed Green Peas",
          "tags": [
           "VG"
          ],
          "ingredients": "peas"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Black Lentils"
+         ]
         }
        ]
       },
@@ -1315,17 +1324,7 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "White Beans, molasses, dark brown sugar, Dijon, ketchup, tomato paste, apple cider vinegar, Worcestershire sauce, black pepper,  salt, onions"
-        },
-        {
-         "name": "Swiss Chard",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Swiss Chard, Lemon Juice, Olive oil, Salt"
+         "ingredients": "White Beans, molasses*, brown sugar, Dijon mustard*, ketchup*, tomato paste, apple cider vinegar, Vegan Worcestershire sauce*, black pepper, salt, onions"
         },
         {
          "name": "Pickle brined Fried Chicken",
@@ -1334,19 +1333,20 @@
           "Milk",
           "Wheat"
          ],
-         "ingredients": "chicken thigh, buttermilk, salt, pepper, paprika, oregano, onion powder, garlic powder, flour, baking powder, cayenne, cornstarch, non-gmo rice bran oil, Tapioca Starch"
+         "ingredients": "chicken thigh, buttermilk, salt, pepper, paprika, oregano, onion powder, garlic powder, flour, baking powder, cayenne, cornstarch, rice bran oil, Tapioca Starch"
         },
         {
-         "name": "BBq'd Tofu Steaks",
+         "name": "Tofu Steaks",
          "main": true,
          "tags": [
-          "VG"
+          "V"
          ],
          "allergens": [
+          "Egg",
           "Soy",
           "Wheat"
          ],
-         "ingredients": "Cauliflower, Paprika, Onion Powdre, Garlic Powder, Chili Powder, Pparika, CXumin, Cayenne, Salt, Pepepr, Rice Bran OIl, BBq Sauce*"
+         "ingredients": "tofu, flour, cayenne, black pepper, salt, paprika, onion powder, garlic powder, egg, oat milk, panko"
         },
         {
          "name": "Corn Bread",
@@ -1358,14 +1358,26 @@
           "Milk",
           "Wheat"
          ],
-         "ingredients": "Flour, Cornmeal, Buttermilk, Butter, Sugar, Salt, Baking powder, Eggs, Salt, baking soda, honey"
+         "ingredients": "Flour, Cornmeal, Buttermilk, Butter, Sugar, Salt, Baking powder, Eggs, baking soda, honey"
         }
        ],
        "extras": [
         {
+         "label": "more",
+         "items": [
+          "Swiss Chard"
+         ]
+        },
+        {
          "label": "sauces",
          "items": [
           "Alabama White Sauce"
+         ]
+        },
+        {
+         "label": "toppings",
+         "items": [
+          "Steamed Garlic Broccoli"
          ]
         }
        ]
@@ -1374,12 +1386,12 @@
        "name": "Wok N tandoor",
        "items": [
         {
-         "name": "Kearala Kadala Curry",
+         "name": "Kerala Kadala Curry",
          "main": true,
          "tags": [
           "VG"
          ],
-         "ingredients": "Black Chickpeas, Onion, Garlic, Ginger, Coconut milk, Salt"
+         "ingredients": "Black Chickpeas, Coconut Milk, Onion, Garlic, Ginger, Green Chili, Tomato, Curry leaves, Salt, Kashmiri Chili Powder"
         },
         {
          "name": "Basmati Rice",
@@ -1393,9 +1405,15 @@
         {
          "label": "toppings",
          "items": [
-          "Cucumber Pachadi",
           "Kerala Fish Moilee",
-          "Spiced Red Kuri Squash"
+          "Spiced Red Kuri Squash",
+          "Cucumber Pachadi"
+         ]
+        },
+        {
+         "label": "more",
+         "items": [
+          "Kerala Shrimp"
          ]
         },
         {
@@ -1410,11 +1428,13 @@
        "name": "Hot Hands",
        "items": [
         {
-         "name": "Chopped Salad",
-         "tags": [
-          "VG"
+         "name": "White Bean and Pork Pizza",
+         "main": true,
+         "allergens": [
+          "Milk",
+          "Wheat"
          ],
-         "ingredients": "Romaine lettuce, Red Cabbage, Garbanzo Bean, Tomato, Cucumber, Pickled Red Onion, Pickling Spice, Pepperoncini Peppers, Red Wine Vinegar, Oregano, Basil, Onion Powder, Salt, Black Pepper, Olive Oil, Rice Bran Oil, Basil, jalapeno, garlic powder, pickled cauliflower, carrot, garlic, cucumber, celery"
+         "ingredients": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour), white beans, salt, pepper, pork, mozzarella, onion, olive oil"
         },
         {
          "name": "Broccoli and Garlic Confit Pizza",
@@ -1426,28 +1446,23 @@
           "Milk",
           "Wheat"
          ],
-         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)"
+         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour), broccoli, mozzarella, garlic, olive oil, salt, pepper"
         },
         {
-         "name": "White Bean and Pork Pizza",
+         "name": "Pepperoni Pizza",
          "main": true,
          "allergens": [
           "Milk",
           "Wheat"
          ],
-         "ingredients": "Pizza dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour)"
+         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Tomato Sauce (Crushed Tomato, Olive Oil, Onion, Garlic, Basil, Oregano, Salt, Pepper) Mozzarella Cheese, pepperoni"
         },
         {
-         "name": "Cheese Pizza",
-         "main": true,
+         "name": "Chopped Salad",
          "tags": [
-          "V"
+          "VG"
          ],
-         "allergens": [
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Tomato Sauce (Crushed Tomato, Olive Oil, Onion, Garlic, Basil, Oregano, Salt, Pepper) Mozzarella Cheese"
+         "ingredients": "Romaine lettuce, Red Cabbage, Garbanzo Bean, Roma Tomato, Cucumber, Pickled Red Onion, Pickling Spice, Pepperoncini Peppers, Red Wine Vinegar, Oregano, Basil, Onion Powder, Salt, Black Pepper, Olive Oil, Rice Bran Oil, Basil, jalapeno, garlic powder, garlic, cucumber, salt, pepper"
         }
        ]
       },
@@ -1481,59 +1496,19 @@
      "stations": [
       {
        "name": "Hot Breakfast",
-       "items": [
-        {
-         "name": "Sesame Congee",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Sesame",
-          "Soy"
-         ],
-         "ingredients": "rice, tamari*, sesame seed, water, Coconut Water"
-        },
-        {
-         "name": "Tamari and Brown Sugar Sweet Potatoes",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "sweet potatoes, tamari*, brown sugar, salt, Rice Bran oil"
-        },
-        {
-         "name": "Poached Egg",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Egg"
-         ],
-         "ingredients": "Egg"
-        },
-        {
-         "name": "Chinese Sausage",
-         "main": true,
-         "ingredients": "Chinese Sausage"
-        },
-        {
-         "name": "Peanuts",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Peanut"
-         ],
-         "ingredients": "Peanuts"
-        }
-       ],
+       "items": [],
        "extras": [
+        {
+         "label": "more",
+         "items": [
+          "Sesame Congee",
+          "Tamari and Brown Sugar Sweet Potatoes",
+          "Poached Egg",
+          "Chinese Sausage",
+          "Peanuts",
+          "Scallions"
+         ]
+        },
         {
          "label": "sauces",
          "items": [
@@ -1541,15 +1516,10 @@
          ]
         },
         {
-         "label": "more",
-         "items": [
-          "Scallions"
-         ]
-        },
-        {
          "label": "toppings",
          "items": [
-          "Roasted Button Mushrooms"
+          "Roasted Button Mushrooms",
+          "Savory Sesame Coconut Peanut Congee Bar"
          ]
         }
        ]
@@ -1977,25 +1947,36 @@
        "name": "Hot Breakfast",
        "items": [
         {
-         "name": "Breakfast baguette with Pesto, \"Tofu Egg\" & Swiss Cheese",
+         "name": "Breakfast baguette with \"Tofu Egg\" & Cheese",
          "main": true,
          "tags": [
           "V"
          ],
          "allergens": [
+          "Milk",
           "Soy",
-          "Tree nuts (almond)"
+          "Wheat"
          ],
-         "ingredients": "Baguette ,Tofu, butter, salt, pepper, swiss cheese, pesto (pistachio, basil, spinach, olive oil, parmesan cheese, Almond, sunflower seeds, garlic) potato"
+         "ingredients": "Baguette ,Tofu, butter, salt, pepper, Cheddar cheese, potato"
         },
         {
-         "name": "Breakfast Baguette with Pesto, Egg, Swiss Cheese",
+         "name": "Breakfast Baguette with Pork, Cheese & Egg",
          "main": true,
          "allergens": [
+          "Egg",
+          "Milk",
           "Soy",
-          "Tree nuts (almond)"
+          "Wheat"
          ],
-         "ingredients": "Baguette, liquid egg*, butter, salt, pepper, swiss cheese, pesto (pistachio, basil, spinach, olive oil, parmesan cheese, Almond, sunflower seeds, garlic), Salami (pork), Potato"
+         "ingredients": "Baguette, liquid egg*, butter, salt, pepper, cheddar cheese, Salami (pork), Potato"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Spicy Aioli"
+         ]
         }
        ]
       },
@@ -2645,27 +2626,35 @@
        ]
       },
       {
-       "name": "Wok N tandoor",
+       "name": "Rotating Plate",
        "items": [
         {
          "name": "Jasmine Rice",
          "tags": [
           "VG"
          ],
-         "ingredients": "jasmine rice"
+         "ingredients": "Jasmine Rice"
         },
         {
-         "name": "Steamed Cauliflower with Garlic & Ginger",
+         "name": "Moo Shoo Pork Bowl",
+         "main": true,
+         "allergens": [
+          "Shellfish (oyster)"
+         ],
+         "ingredients": "ground pork, garlic, ginger, five spices, hoisin sauce, oyster sauce, sugar \nrice bran oil"
+        },
+        {
+         "name": "Scallion Soy Sauce",
          "tags": [
           "VG"
          ],
          "allergens": [
-          "Sesame"
+          "Soy"
          ],
-         "ingredients": "Cauliflower, garlic, ginger, salt, pepper, vegan fish sauce"
+         "ingredients": "Tamari, Sugar, Vinegar, Scallion"
         },
         {
-         "name": "Crispy Thai Tofu with Basil",
+         "name": "Moo Shoo Tofu Bowl",
          "main": true,
          "tags": [
           "VG"
@@ -2673,26 +2662,18 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Tofu, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, mushroom stir fry sauce*, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, green beans."
+         "ingredients": "Tofu, garlic, ginger, five spices, hoisin sauce, vegan oyster sauce, sugar ,rice bran oil"
         },
         {
-         "name": "Thai Basil Chicken",
-         "main": true,
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Chicken Thighs, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, sugar, vegetable stock\n\ngarlic ginger oyster sauce basil and fish sauce"
-        },
-        {
-         "name": "Sweet & Sour Sauce",
+         "name": "Roasted Cabbage with Sweet & Sour Sauce",
          "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
-          "Fish"
+          "Soy"
          ],
-         "ingredients": "garlic, sugar, chili, sambal, vinegar, ginegr"
+         "ingredients": "cabbage, rice bran oil, garlic, salt, Tamari, sugar, vinegar, Cornstarch"
         }
        ]
       },
@@ -2942,14 +2923,14 @@
        "name": "Pure",
        "items": [
         {
-         "name": "Toasted Farro Pilaf",
+         "name": "Toasted Barley Pilaf",
          "tags": [
           "VG"
          ],
          "allergens": [
           "Wheat"
          ],
-         "ingredients": "Farro, Onion, celery, parsley, lemon juice, olive oil"
+         "ingredients": "Barley, Onion, celery, parsley, lemon juice, olive oil"
         },
         {
          "name": "Steamed Zucchini",
@@ -2991,18 +2972,18 @@
         {
          "name": "Bavette Steak",
          "main": true,
-         "ingredients": "NEED"
+         "ingredients": "Bavette Steak, Rice Bran oil, Garlic, Rosemary, Parsley, Salt, Pepper"
         },
         {
          "name": "Yorkshire Pudding",
-         "ingredients": "NEED"
+         "ingredients": "Flour, Rice bran oil, Milk, Eggs, Salt,"
         },
         {
          "name": "Glazed Carrots",
          "tags": [
           "VG"
          ],
-         "ingredients": "carrots, salt, rice bran oil,"
+         "ingredients": "carrots, salt, rice bran oil, honey, lemon juice, herbs"
         },
         {
          "name": "Green Peas",
@@ -3010,6 +2991,15 @@
           "VG"
          ],
          "ingredients": "peas"
+        },
+        {
+         "name": "Mushroom Gravy",
+         "main": true,
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Onion, garlic, Mushroom, Mushroom seasoning, butter, flour, heavy cream, sour cream, chives, vegetable stock"
         }
        ],
        "extras": [
@@ -3022,54 +3012,50 @@
        ]
       },
       {
-       "name": "Rotating Plate",
+       "name": "Wok N tandoor",
        "items": [
         {
-         "name": "Jasmine Rice",
+         "name": "Basmati Rice",
          "tags": [
           "VG"
          ],
-         "ingredients": "Jasmine Rice"
+         "ingredients": "Basmati Rice"
         },
         {
-         "name": "Moo Shoo Pork Bowl",
+         "name": "Steamed Garlic & Ginger Broccoli",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "broccoli, garlic, Ginger, Salt"
+        },
+        {
+         "name": "Roasted Sesame General Tso's Chicken",
          "main": true,
          "allergens": [
-          "Shellfish (oyster)"
+          "Soy",
+          "Wheat"
          ],
-         "ingredients": "ground pork, garlic, ginger, five spices, hoisin sauce, oyster sauce, sugar \nrice bran oil"
+         "ingredients": "chicken, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper"
         },
         {
-         "name": "Scallion Soy Sauce",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Tamari, Sugar, Vinegar, Scallion"
-        },
-        {
-         "name": "Moo Shoo Tofu Bowl",
+         "name": "Roasted Sesame General Tso's Tofu",
          "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
-          "Soy"
+          "Soy",
+          "Wheat"
          ],
-         "ingredients": "Tofu, garlic, ginger, five spices, hoisin sauce, vegan oyster sauce, sugar ,rice bran oil"
-        },
+         "ingredients": "tofu, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper"
+        }
+       ],
+       "extras": [
         {
-         "name": "Roasted Cabbage with Sweet & Sour Sauce",
-         "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "cabbage, rice bran oil, garlic, salt, Tamari, sugar, vinegar, Cornstarch"
+         "label": "toppings",
+         "items": [
+          "General TSO's Sauce"
+         ]
         }
        ]
       },
@@ -3387,7 +3373,7 @@
          "tags": [
           "VG"
          ],
-         "ingredients": "cauliflower, salt, black pepper, rice bran oil"
+         "ingredients": "cauliflower, salt, black pepper, Olive oil"
         },
         {
          "name": "Vegan Soup",
@@ -3396,13 +3382,14 @@
          ]
         },
         {
-         "name": "Mashed Potatoes",
+         "name": "Steamed Potatoes",
          "tags": [
           "V"
          ],
          "allergens": [
           "Milk"
-         ]
+         ],
+         "ingredients": "Potatoes"
         },
         {
          "name": "Steamed Corn",
@@ -3417,47 +3404,51 @@
        "name": "Wok N tandoor",
        "items": [
         {
-         "name": "Basmati Rice",
+         "name": "Jasmine Rice",
          "tags": [
           "VG"
          ],
-         "ingredients": "Basmati Rice"
+         "ingredients": "jasmine rice"
         },
         {
-         "name": "Steamed Garlic & Ginger Broccoli",
+         "name": "Steamed Cauliflower with Garlic & Ginger",
          "tags": [
           "VG"
          ],
-         "ingredients": "broccoli, garlic, Ginger, Salt"
-        },
-        {
-         "name": "Roasted Sesame General Tso's Chicken",
-         "main": true,
          "allergens": [
-          "Soy",
-          "Wheat"
+          "Sesame"
          ],
-         "ingredients": "chicken, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper"
+         "ingredients": "Cauliflower, garlic, ginger, salt, pepper, vegan fish sauce"
         },
         {
-         "name": "Roasted Sesame General Tso's Tofu",
+         "name": "Roasted Thai Tofu with Basil",
          "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
-          "Soy",
-          "Wheat"
+          "Soy"
          ],
-         "ingredients": "tofu, hoisin sauce, tamari, rice vinegar, sambal, brown sugar, sesame oil, corn flour, chicken base, ginger, garlic, non-GMO rice bran oil, salt, black pepper"
-        }
-       ],
-       "extras": [
+         "ingredients": "Tofu, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, mushroom stir fry sauce*, dark soy sauce, vegan fish sauce, palm sugar, vegetable stock, green beans."
+        },
         {
-         "label": "toppings",
-         "items": [
-          "General TSO's Sauce"
-         ]
+         "name": "Sweet & Sour Sauce",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Fish"
+         ],
+         "ingredients": "garlic, sugar, chili, sambal, vinegar, ginegr"
+        },
+        {
+         "name": "Thai Basil Chicken",
+         "main": true,
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Chicken Thighs, Light soy sauce, White pepper, Garlic, Rice Bran oil, salt, cornstarch, thai basil, Shallot, red bell peppers, oyster sauce, dark soy sauce, vegan fish sauce, sugar, vegetable stock\n\ngarlic ginger oyster sauce basil and fish sauce"
         }
        ]
       },
@@ -3526,7 +3517,7 @@
          "tags": [
           "VG"
          ],
-         "ingredients": "NEED"
+         "ingredients": "Radicchio, Apple, Celery, Parmesan Cheese, sunflower seeds, Balsamic Vinegar, Mustard, Agave, Rice bran oil, salt, pepper"
         },
         {
          "name": "Mushroom, Chickpea & Broccoli with Vodka Cream Sauce",
@@ -3537,7 +3528,7 @@
          "allergens": [
           "Milk"
          ],
-         "ingredients": "NEED"
+         "ingredients": "Garbanzo Bean, Mushroom, Onion, garlic, Oregano, red pepper flakes, Basil, Tomato, Vodka, Heavy Cream, Salt, Pepper, Olive Oil, Pasta"
         },
         {
          "name": "Sausage and Broccoli Pasta with Vodka Cream Sauce",
@@ -3546,7 +3537,7 @@
           "Milk",
           "Wheat"
          ],
-         "ingredients": "NEED"
+         "ingredients": "Pork sausage, Onion, garlic, Oregano,  red pepper flakes, Basil, Tomato, Vodka, Heavy Cream, Salt, Pepper, Olive Oil, Pasta"
         }
        ],
        "extras": [
