@@ -1,6 +1,6 @@
 {
  "location": "Bellevue",
- "updated": "2026-12-15T11:18:04+00:00",
+ "updated": "2026-12-16T06:56:27+00:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -610,6 +610,11 @@
        "name": "Pure",
        "items": [
         {
+         "name": "Smoked Chicken Thighs",
+         "main": true,
+         "ingredients": "chicken, wood chips, salt, pepper, olive oil"
+        },
+        {
          "name": "Herb Tofu",
          "main": true,
          "tags": [
@@ -618,24 +623,21 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "tofu, parsley, onion, rice bran oil"
-        },
-        {
-         "name": "Smoked Chicken Thighs",
-         "main": true,
-         "ingredients": "chicken, wood chips, salt, pepper, olive oil"
-        },
-        {
-         "name": "Vegan Soup",
-         "tags": [
-          "VG"
-         ]
+         "ingredients": "tofu, parsley, olive oil, salt, pepper"
         },
         {
          "name": "Brown Rice",
          "tags": [
           "VG"
-         ]
+         ],
+         "ingredients": "brown rice, water, salt"
+        },
+        {
+         "name": "Roasted Vegetable Soup",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "veg stock, garlic, herbs, zucchini, cauliflower, olive oil, salt, pepper"
         }
        ],
        "extras": [
@@ -656,28 +658,35 @@
          "ingredients": "Chicken, Onion, Bell Pepper, Garlic, Cumin, Tajin, Lime Juice, Salt, Pepper, Parika, Guajillo Chili, Rice bran Oil,"
         },
         {
-         "name": "Mushroom, Pasilla Pepper & Cumin Roasted Potato Bowl",
-         "ingredients": "Onion, Bell Pepper, Portabella Mushroom, Garlic, Cumin, Rice Bran Oil, Paprika, Tajin, Lime Juice, Chili, Salt, Pepper"
+         "name": "Roasted Fajita Mushroom Bowl",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "mushroom, chipotle, tajin, salt, pepper, paprika, lime juice"
         },
         {
          "name": "Tortilla Chips",
+         "tags": [
+          "VG"
+         ],
          "ingredients": "Corn Tortilla, Rice Bran Oil, Salt"
-        },
-        {
-         "name": "Lettuce"
         }
        ],
        "extras": [
         {
          "label": "toppings",
          "items": [
-          "Radish"
+          "Romaine lettuce",
+          "Pico",
+          "Radish",
+          "Jalapeno",
+          "Sour Cream"
          ]
         },
         {
          "label": "sauces",
          "items": [
-          "Sour Cream",
           "Queso Fundido"
          ]
         }
@@ -687,26 +696,9 @@
        "name": "Wok N tandoor",
        "items": [
         {
-         "name": "Bread Pakora",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Wheat"
-         ],
-         "ingredients": "white bread, cumin, Cardamon, Cilantro, Salt, Chaat Masala, Chickpea Flour, water, Rice Bran Oil"
-        },
-        {
-         "name": "Sweet Potato Sabzi",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Broccoli, Sweet Potato, Cumin, Turmeric, Salt, Nigella Seeds, Rice Bran Oil, Kashmiri Chili Powder, Tomato"
-        },
-        {
          "name": "Spicy and Tangy Goan Chicken",
          "main": true,
-         "ingredients": "Chicken Thigh, Onion, Tomato, Garlic, Ginger, Cumin, Coriander, Carrot, Potato, Peas, Black Pepper, Green Chili, Salt, Lemon Juice, Rice Bran Oil"
+         "ingredients": "Chicken Thigh, Onion, Tomato, Garlic, Ginger, Cumin, Coriander, Carrot, Potato, Peas, Black Pepper, Green Chili, Salt, Lemon Juice, Rice Bran Oil, cilantro"
         },
         {
          "name": "Spicy Goan Tofu",
@@ -717,7 +709,7 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Tofu, Onion, Tomato, Garlic, Ginger, Cumin, Coriander, Carrot, Potato, Peas, Black Pepper, Green Chili, Salt, Lemon Juice, Rice Bran Oil, Cinnamon, Turmeric, Chinese Chilis, Jaggery, Vinegar"
+         "ingredients": "Tofu, Onion, Tomato, Garlic, Ginger, Cumin, Coriander, Carrot, Potato, Peas, Black Pepper, Green Chili, Salt, Lemon Juice, Rice Bran Oil, Cinnamon, Turmeric, Chinese Chilis, Jaggery, Vinegar, cilantro"
         },
         {
          "name": "Basmati Rice",
@@ -725,44 +717,29 @@
           "VG"
          ],
          "ingredients": "basmati rice, water"
+        },
+        {
+         "name": "Sweet Potato Sabzi",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Broccoli, Garlic, Ginger, Sweet Potato, Cumin, Turmeric, Salt, Nigella Seeds, Rice Bran Oil, Kashmiri Chili Powder, Tomato, Tamarind, Coconut Milk, Coconut Flakes"
+        },
+        {
+         "name": "Bread Pakora",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Wheat"
+         ],
+         "ingredients": "white bread, Salt, Chickpea Flour, water, Rice Bran Oil, methi, turmeric, chili flakes, garam masala"
         }
        ]
       },
       {
        "name": "Hot Hands",
        "items": [
-        {
-         "name": "Onion Rings*",
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk",
-          "Wheat"
-         ]
-        },
-        {
-         "name": "Charred Corn Salad",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "Corn, Black Bean, Onion, Garlic, Rice Bran Oil, Cumin, Paprika, Oregano, Cilantro, Roma Tomato, Olive oil, Lime Juice, Salt, Pepper"
-        },
-        {
-         "name": "French Fries*",
-         "tags": [
-          "VG"
-         ]
-        },
-        {
-         "name": "Turkey & Avocado Burrito",
-         "main": true,
-         "allergens": [
-          "Milk",
-          "Wheat"
-         ],
-         "ingredients": "Turkey*, Onion, Bell Pepper, Jasmine Rice, Cumin, Paprika, Onion, Garlic, Rice Bran Oil, Avocado, Cheddar Cheese"
-        },
         {
          "name": "Sweet Potato & Avocado Burrito",
          "main": true,
@@ -773,10 +750,40 @@
           "Milk",
           "Wheat"
          ],
-         "ingredients": "sweet potato, avocado, Onion, Bell Pepper, Jasmine Rice, Cumin, Paprika, Onion, Garlic, Rice Bran Oil, Avocado, Cheddar Cheese"
+         "ingredients": "sweet potato, avocado, Bell Pepper, Jasmine Rice, Cumin, Paprika, Onion, Garlic, Rice Bran Oil, Avocado, Cheddar Cheese, jalapeno, olive oil"
+        },
+        {
+         "name": "Onion Rings*",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ]
+        },
+        {
+         "name": "French Fries*",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
+         "name": "Charred Corn Salad",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Corn, Black Bean, Onion, Garlic, Rice Bran Oil, Cumin, Paprika, Oregano, Cilantro, Tomato, Olive oil, Lime Juice, Salt, Pepper"
         }
        ],
        "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Turkey, Bacon & Avocado Burrito"
+         ]
+        },
         {
          "label": "sauces",
          "items": [
@@ -792,12 +799,12 @@
          "name": "Fruit"
         },
         {
-         "name": "Rice Krispy Treats",
+         "name": "White Chocolate Peppermint Rice Krispy Treats",
          "allergens": [
           "Milk",
           "Soy"
          ],
-         "ingredients": "Rice Krispy Cereal, butter, marshmallows (may contain Animal Byproduct), salt, vanilla",
+         "ingredients": "Rice Krispy Cereal, butter, marshmallows (may contain Animal Byproduct), salt, vanilla, white Chocolate, Peppermint extract, Peppermint Candies*",
          "main": true
         }
        ]
@@ -972,11 +979,17 @@
        "name": "Rotating Plate",
        "items": [
         {
-         "name": "Crudite",
-         "ingredients": "carrot, radish, cauliflower, tomatoes, blanched veggies, hummus, green goddess, tapenade"
+         "name": "Crudite with Sesame",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Sesame"
+         ],
+         "ingredients": "carrot, radish, Broccoli, tomatoes, Celery, hummus (Chickpeas, Garlic, Lemon, Cumin, Coriander, Olive oil, Tahini, Salt)"
         },
         {
-         "name": "Roasted Grape and Brie Bialy",
+         "name": "Roasted Mushroom & Caramelized Onion Bialy",
          "main": true,
          "tags": [
           "V"
@@ -985,15 +998,26 @@
           "Milk",
           "Wheat"
          ],
-         "ingredients": "Bread Flour, Olive oil, Salt, Yeast, Malt Syrup, Onion, Grape, Thyme, Vinegar, Brie Cheese"
+         "ingredients": "Bread Flour, Olive oil, Salt, Yeast, Malt Syrup, Onion, Mushroom, Thyme, Vinegar, Mozzrella Cheese"
         },
         {
-         "name": "Carrot Hummus",
-         "ingredients": "Carrot, Olive oil, Agave, Salt, Coriander, Everything seasoning*, Gluten free Crisp, Dill"
+         "name": "Roasted Sesame Carrot Bruschetta",
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Sesame",
+          "Wheat"
+         ],
+         "ingredients": "Carrot, Olive oil, Salt, Coriander, Cumin, Tahini, Lemon Juice, Focaccia (Flour, Olive oil, Salt, Yeast, Sugar) Dill"
         },
         {
          "name": "Winter Sausage Rolls",
          "main": true,
+         "allergens": [
+          "Milk",
+          "Wheat"
+         ],
          "ingredients": "Pure Country farms Pork Sausage, ONion, Clove, Nutmeg, Allspice, Cranberry, Orange Juice, Sugar, Salt, Thyme, Puff Pastry*, Parsley, Dijion Mustard"
         },
         {
@@ -1002,10 +1026,16 @@
          "tags": [
           "VG"
          ],
+         "allergens": [
+          "Wheat"
+         ],
          "ingredients": "Quinoa, Zucchini, Onion, Garlic, Herbs, Salt, Rice Bran Oil, Butternut Squash Puree (Butternut Squash, Brown Butter, Lemon Juice)"
         },
         {
          "name": "Lemon Bars*",
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Egg",
           "Milk",
@@ -1013,26 +1043,52 @@
          ]
         },
         {
-         "name": "Snickerdoodle Cookie*",
+         "name": "Walnut Snickerdoodle Cookie*",
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Egg",
           "Milk",
           "Tree nuts (almond)",
           "Wheat"
-         ]
+         ],
+         "ingredients": "all purpose flour, brown sugar, walnuts, cinnamon, cardamom, nutmeg, applesauce, egg yolks, yogurt, powdered sugar"
         },
         {
-         "name": "Brownie Bites",
+         "name": "Pumpkin Walnut Crisp",
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Egg",
           "Milk",
+          "Tree nuts (walnut)",
           "Wheat"
          ],
-         "ingredients": "Cocoa Powder, Flour, Butter, Sugar, Egg, Salt, Vanilla, Sugar, Peppermint, Chocolate"
+         "ingredients": "Pumpkin, Butter, Egg, condensed milk, Sugar, Cinnamon, Walnuts, Oats, Yellow Cake Mix*"
         },
         {
-         "name": "Apple Cider Spritzer",
-         "ingredients": "Apple Cider, Cinnamon, Agave, ginger, sparkling water"
+         "name": "Blackberry Chai Spritz",
+         "tags": [
+          "VG"
+         ],
+         "ingredients": "Blackberry, Agave, Cinnamon, Allspice, Star Anise, Lemon Juice, Soda Water, Chai Tea"
+        },
+        {
+         "name": "Charcuterie Board",
+         "allergens": [
+          "Milk"
+         ],
+         "ingredients": "Spicy Salami, Prosciutto, Salami, Squash Mostarda (Dijon Mustard, Butternut Squash, Whole Grain Mustard, Vinegar, Honey, Parsley, Salt), Pickles, Artichoke Salad (Artichoke, lemon, parsley, Red pepper flakes, salt)"
+        }
+       ],
+       "extras": [
+        {
+         "label": "toppings",
+         "items": [
+          "Cheese Board"
+         ]
         }
        ]
       },
@@ -1041,32 +1097,39 @@
        "items": [
         {
          "name": "Pineapple & Tofu Skewers",
-         "ingredients": "Tofu, Pineapple, Rice Bran Oil, Salt, LIme, Chili Crisp(Shallot, Garlic, Ginger, Brown Sugar, Salt, Rice Bran Oil, Scallion"
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "Tofu, Pineapple, Rice Bran Oil, Salt, LIme, Chili Crisp (Shallot, Garlic, Ginger, Brown Sugar, Salt, Rice Bran Oil, Scallion"
         },
         {
-         "name": "Sausage & Cranberry Rolls",
-         "main": true,
-         "ingredients": "Pure Country farms Pork Sausage, ONion, Clove, Nutmeg, Allspice, Cranberry, Orange Juice, Sugar, Salt, Thyme, Puff Pastry*, Parsley, Dijion Mustard"
-        },
-        {
-         "name": "Korean Fried Chicken Slider",
+         "name": "Korean Sesame Fried Chicken Slider",
          "main": true,
          "allergens": [
           "Sesame",
           "Soy"
          ],
-         "ingredients": "chicken, rice wine, garlic, salt, black pepper, potato starch, sauce (ketchup, gochujang, honey, brown sugar, tamari, garlic, sesame oil, sesame seed), green onion"
+         "ingredients": "chicken, rice wine, garlic, salt, black pepper, potato starch, sauce (ketchup, gochujang, honey, brown sugar, tamari, garlic, sesame oil, sesame seed), green onion, Hoagie Roll"
         },
         {
-         "name": "Mexican Style Mezze Board",
+         "name": "Cheese Board",
          "main": true,
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Milk"
          ],
-         "ingredients": "Guacamole (Avocado, Onion, Garlic, Tomato, Cilantro, Lemon Juice, Cumin, Salt) , Queso Dip (Cheddar Cheese, Cornstarch, Butter, Garlic, Onion, Evaporated Milk, Tomato, Onion Powder, Chili, Cilantro, Paprika, Heavy Cream, Salt), Tortilla Chips, Salsa (Onion, Tomato, Garlic, Chili, Cilantro, Lemon JUice, Salt), Finocchiona, Tajin Dipped Jicama, Bell Peppers"
+         "ingredients": "Cheddar Cheese, Brie Cheese, Pepperjack Cheese, Havarti Cheese, Dates, Honey, Dried Apricots"
         },
         {
          "name": "Lemon Bars*",
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Egg",
           "Milk",
@@ -1075,13 +1138,20 @@
         },
         {
          "name": "Tofu Banh Mi",
+         "tags": [
+          "VG"
+         ],
          "allergens": [
+          "Soy",
           "Wheat"
          ],
-         "ingredients": "Slider Roll*, Spam, Carrot, Sriracha, Mayonnaise, Fish Sauce, Jalapeno, Cilantro, Cucumber"
+         "ingredients": "Hoagie Roll*, Tofu, Sriracha, Vegan Mayonnaise, Vegan Fish Sauce, Jalapeno, Cilantro, Cucumber, Pickled Carrot & Daikon"
         },
         {
-         "name": "Snickerdoodle Cookie*",
+         "name": "Walnut Snickerdoodle Cookie*",
+         "tags": [
+          "V"
+         ],
          "allergens": [
           "Egg",
           "Milk",
@@ -1091,16 +1161,16 @@
          "ingredients": "all purpose flour, brown sugar, walnuts, cinnamon, cardamom, nutmeg, applesauce, egg yolks, yogurt, powdered sugar"
         },
         {
-         "name": "Brownies",
-         "ingredients": "Cocoa Powder, Flour, Butter, Sugar, Salt, Vanilla, Egg, Chocolate, Peppermint"
+         "name": "Charcuterie Board",
+         "ingredients": "Spicy Salami, Prosciutto, Salami, Squash Mostarda (Dijon Mustard, Butternut Squash, Whole Grain Mustard, Vinegar, Honey, Parsley, Salt), Pickles, Artichoke Salad (Artichoke, lemon, parsley, Red pepper flakes, salt)"
         }
        ],
        "extras": [
         {
          "label": "toppings",
          "items": [
-          "Compostable Items",
-          "Roasted Carrot Bruschetta",
+          "Pumpkin Walnut Crisp",
+          "Roasted Sesame Carrot Bruschetta",
           "Fried Peanuts"
          ]
         }
@@ -1213,17 +1283,17 @@
          "ingredients": "tofu, rice bran oil, salt, pepper"
         },
         {
+         "name": "Vegan Soup",
+         "tags": [
+          "VG"
+         ]
+        },
+        {
          "name": "Black Beans",
          "tags": [
           "VG"
          ],
          "ingredients": "black beans, olive oil, salt, pepper, lemon juice, parsley"
-        },
-        {
-         "name": "Vegan Soup",
-         "tags": [
-          "VG"
-         ]
         },
         {
          "name": "Green Peas",
@@ -1388,7 +1458,18 @@
          "name": "Fruit"
         },
         {
-         "name": "Sweet Eat",
+         "name": "Peanut Butter Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Peanut",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "Peanut Butter Cookies*",
          "main": true
         }
        ]
@@ -1402,6 +1483,29 @@
        "name": "Hot Breakfast",
        "items": [
         {
+         "name": "Sesame Congee",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Sesame",
+          "Soy"
+         ],
+         "ingredients": "rice, tamari*, sesame seed, water, Coconut Water"
+        },
+        {
+         "name": "Tamari and Brown Sugar Sweet Potatoes",
+         "main": true,
+         "tags": [
+          "VG"
+         ],
+         "allergens": [
+          "Soy"
+         ],
+         "ingredients": "sweet potatoes, tamari*, brown sugar, salt, Rice Bran oil"
+        },
+        {
          "name": "Poached Egg",
          "main": true,
          "tags": [
@@ -1413,45 +1517,39 @@
          "ingredients": "Egg"
         },
         {
-         "name": "Sesame Congee",
+         "name": "Chinese Sausage",
          "main": true,
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Sesame",
-          "Soy"
-         ],
-         "ingredients": "rice, tamari, sesame seed, water, Coconut Water"
+         "ingredients": "Chinese Sausage"
         },
         {
-         "name": "Peanuts*",
+         "name": "Peanuts",
          "main": true,
          "tags": [
           "VG"
          ],
          "allergens": [
           "Peanut"
-         ]
-        },
-        {
-         "name": "Chinese Sausage",
-         "main": true,
-         "ingredients": "Chinese Sausage *"
+         ],
+         "ingredients": "Peanuts"
         }
        ],
        "extras": [
         {
+         "label": "sauces",
+         "items": [
+          "Chili Oil"
+         ]
+        },
+        {
          "label": "more",
          "items": [
-          "Tamari and Brown Sugar Sweet Potatoes",
           "Scallions"
          ]
         },
         {
-         "label": "sauces",
+         "label": "toppings",
          "items": [
-          "Chili Oil"
+          "Roasted Button Mushrooms"
          ]
         }
        ]
@@ -1514,7 +1612,7 @@
          ]
         },
         {
-         "name": "Macrina Spinach Cheese Buns",
+         "name": "Mushroom Scones",
          "tags": [
           "V"
          ],
@@ -1522,7 +1620,8 @@
           "Egg",
           "Milk",
           "Wheat"
-         ]
+         ],
+         "ingredients": "Flour, sugar, baking powder, salt, pepper, onion powder, garlic powder, butter, heavy cream, eggs, cheese, mushrooms, onions"
         }
        ],
        "extras": [
