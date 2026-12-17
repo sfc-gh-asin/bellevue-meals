@@ -1,6 +1,6 @@
 {
  "location": "Bellevue",
- "updated": "2026-12-16T22:08:12+00:00",
+ "updated": "2026-12-17T18:54:14+00:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -1754,10 +1754,11 @@
          "ingredients": "shrimp, olive oil, herbs, lemon juice, salt"
         },
         {
-         "name": "Vegan Soup",
+         "name": "Carrot & Zucchini Soup",
          "tags": [
           "VG"
-         ]
+         ],
+         "ingredients": "Carrot, Zucchini, Cauliflower, vegetable stock, onions, garlic, salt, pepper, herbs"
         },
         {
          "name": "Thai Red Rice",
@@ -1767,7 +1768,7 @@
          "ingredients": "Red Rice, water"
         },
         {
-         "name": "Cauliflower",
+         "name": "Steamed Cauliflower",
          "tags": [
           "VG"
          ],
@@ -1801,14 +1802,14 @@
           "Sesame",
           "Soy"
          ],
-         "ingredients": "Pork Butt, Onion, Garlic, Oregano, Pepita, Guajillo Chili, Pepita, Cumin, Worcestershire sauce, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, Chayote, White"
+         "ingredients": "Pork Butt, Onion, Garlic, Oregano, Pepita, Guajillo Chili, Pepita, Cumin, Vegan Worcestershire sauce*, Achiote, Diced Tomato, Sesame seed, Peanut, Bay Leaf, Potato, Carrot, Chayote, White vinegar"
         },
         {
          "name": "Roasted Plantains",
          "tags": [
           "VG"
          ],
-         "ingredients": "Cinnamon, Sugar, Clove, Salt, Plantain"
+         "ingredients": "Cinnamon, Sugar, Clove, Salt, Plantain, rice bran oil"
         }
        ],
        "extras": [
@@ -1829,7 +1830,7 @@
          "tags": [
           "VG"
          ],
-         "ingredients": "Cucumber, red Onion, Roma Tomato, Green chili, Cilantro, Lime Juice, Cumin, Salt, Pepper, Chaat Masala*"
+         "ingredients": "Cucumber, red Onion, Roma Tomato, Green chili, Cilantro, Lime Juice, Cumin, Salt, Pepper, Chaat Masala*, scallion,"
         },
         {
          "name": "Chili Garlic Fried Rice",
@@ -1839,17 +1840,7 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Bell Pepper, Onion, Carrot, Tamari*, Green Chili Sauce*, Vinegar, MSG, Salt, Rice Bran Oil"
-        },
-        {
-         "name": "Chili Cauliflower",
-         "tags": [
-          "VG"
-         ],
-         "allergens": [
-          "Soy"
-         ],
-         "ingredients": "Cauliflower, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil"
+         "ingredients": "Bell Pepper, Onion, Carrot, Tamari*, cumin seeds, MSG, Salt, Rice Bran Oil"
         },
         {
          "name": "Mushroom Chili",
@@ -1859,7 +1850,7 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Shiitake mushroom, Button Mushroom, Tamari*, Green Chili Sauce, Red Chili Sauce, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil"
+         "ingredients": "Button Mushroom, Tamari*, Green Chili, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil"
         },
         {
          "name": "Halal Chili Chicken",
@@ -1867,7 +1858,7 @@
          "allergens": [
           "Soy"
          ],
-         "ingredients": "Halal Chicken Thigh, Onion, Bell Pepper, Green Chili, Cilantro, Scallion, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil"
+         "ingredients": "Halal Chicken Thigh, Cilantro, Scallion, Tamari*, Vinegar, White Pepper, Salt, Black Pepper, Rice Bran Oil, Sriracha, ketchup*, sugar"
         },
         {
          "name": "Vegetable Manchurian",
@@ -1876,9 +1867,10 @@
           "VG"
          ],
          "allergens": [
-          "Soy"
+          "Soy",
+          "Wheat"
          ],
-         "ingredients": "Celery, Cabbage, Carrots, Onion, white pepper, Salt, Black Pepper, Cornstarch, Rice Flour, Tamari*, Green Chili Sauce*, Red Chili Sauce*, Vinegar"
+         "ingredients": "Celery, Cabbage, Carrots, Onion, white pepper, Salt, Black Pepper, Cornstarch, Rice Flour, Tamari*,  Vinegar, ketchup*, sugar, garlic, ginger, flour"
         }
        ],
        "extras": [
@@ -1894,11 +1886,11 @@
        "name": "Hot Hands",
        "items": [
         {
-         "name": "Chopped Salad",
+         "name": "Pickled Carrot & Cabbage Salad",
          "tags": [
           "VG"
          ],
-         "ingredients": "romaine lettuce, raddichio, garbanzo beans, tomato, pickled red onion, pepperoncini peppers, red wine vinegar, garlic, oregano, basil, onion powder, salt, black pepper, olive oil"
+         "ingredients": "napa cabbage, red onion, pickled carrots, cilantro, poppy seeds, olive oil, agave, salt, pepper"
         },
         {
          "name": "Caramelized Onion & Mushroom Bialy",
@@ -1910,19 +1902,16 @@
           "Milk",
           "Wheat"
          ],
-         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Onion, Mushroom, Rice Bran Oil, Herbs, Cheese"
+         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Onion, Mushrooms, Rice Bran Oil, Herbs, salt, pepper, mozzarella, chives, mushroom seasoning*, truffle oil, garlic confit"
         },
         {
          "name": "Steak & Cheese Bialy",
          "main": true,
-         "tags": [
-          "V"
-         ],
          "allergens": [
           "Milk",
           "Wheat"
          ],
-         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Sliced Beef, Onion, Adobo Seasoning (Garlic powder, Onion Powder, Salt, Oregano, Black Pepper, Turmeric, Cumin), Rice Bran Oil, American Cheese"
+         "ingredients": "Pizza Dough (Flour, Barley Malt, Yeast, Olive Oil, Salt, Edison Bread Flour) Sliced Beef, Onion, Adobo Seasoning (Garlic powder, Onion Powder, Salt, Oregano, Black Pepper, Turmeric, Cumin), Rice Bran Oil, American Cheese, nigella seeds, chives, truffle oil, garlic confit"
         }
        ]
       },
@@ -1933,7 +1922,16 @@
          "name": "Fruit"
         },
         {
-         "name": "Sweet Eat",
+         "name": "Snowflake Sugar Cookies",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Wheat"
+         ],
+         "ingredients": "Flour, baking powder, salt, butter, sugar, eggs, vanilla extract",
          "main": true
         }
        ]
@@ -1947,19 +1945,6 @@
        "name": "Hot Breakfast",
        "items": [
         {
-         "name": "Breakfast baguette with \"Tofu Egg\" & Cheese",
-         "main": true,
-         "tags": [
-          "V"
-         ],
-         "allergens": [
-          "Milk",
-          "Soy",
-          "Wheat"
-         ],
-         "ingredients": "Baguette ,Tofu, butter, salt, pepper, Cheddar cheese, potato"
-        },
-        {
          "name": "Breakfast Baguette with Pork, Cheese & Egg",
          "main": true,
          "allergens": [
@@ -1968,7 +1953,21 @@
           "Soy",
           "Wheat"
          ],
-         "ingredients": "Baguette, liquid egg*, butter, salt, pepper, cheddar cheese, Salami (pork), Potato"
+         "ingredients": "Baguette, liquid egg*, butter, salt, pepper, cheddar cheese, Salami (pork), Potato, Spicy Aioli (Vegan Mayonnaise*, Paprika, salt, pepper, cayenne, chipotle)"
+        },
+        {
+         "name": "Breakfast baguette with Egg, Tofu & Cheese",
+         "main": true,
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "Baguette ,Tofu, butter, salt, pepper, Cheddar cheese, potato, egg, Spicy Aioli (Vegan Mayonnaise*, Paprika, salt, pepper, cayenne, chipotle)"
         }
        ],
        "extras": [
@@ -2047,6 +2046,19 @@
           "Milk",
           "Wheat"
          ]
+        },
+        {
+         "name": "Cranberry Orange Muffins",
+         "tags": [
+          "V"
+         ],
+         "allergens": [
+          "Egg",
+          "Milk",
+          "Soy",
+          "Wheat"
+         ],
+         "ingredients": "Milk, rice bran oil, egg, yogurt, flour, sugar, baking powder, salt, nutmeg, orange zest, cranberries, white chocolate chips, coarse sugar"
         }
        ],
        "extras": [
@@ -2081,7 +2093,8 @@
           "Granola",
           "Peanut Butter",
           "Walnut",
-          "Watermelon"
+          "Watermelon",
+          "Strawberry Cream Cheese"
          ]
         },
         {
@@ -2294,7 +2307,10 @@
          "name": "Fruit"
         },
         {
-         "name": "Sweet Eat",
+         "name": "Pfeffernüsse",
+         "tags": [
+          "V"
+         ],
          "main": true
         }
        ]
@@ -2984,13 +3000,6 @@
           "VG"
          ],
          "ingredients": "carrots, salt, rice bran oil, honey, lemon juice, herbs"
-        },
-        {
-         "name": "Green Peas",
-         "tags": [
-          "VG"
-         ],
-         "ingredients": "peas"
         },
         {
          "name": "Mushroom Gravy",
